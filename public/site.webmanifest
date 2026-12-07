@@ -1,0 +1,23 @@
+{
+  "name": "DotaCheats",
+  "short_name": "DotaCheats",
+  "description": "Dota 2 cheats with scripts, map hack, zoom hack and skin changer for PC.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0d10",
+  "theme_color": "#7f3dee",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/images/blog/owfavicon.png",
+      "sizes": "any",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/blog/owfavicon.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
