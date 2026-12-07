@@ -27,16 +27,16 @@ export const forumCategories = [{name:'Product questions',tone:'blue',icon:'navB
 export const forumPosts: ForumPost[] = [
   {
     "slug": "discussion-aimbot-comparison",
-    "title": "Which page shows the aim panel?",
+    "title": "Where is the aim menu photo?",
     "category": "Gallery",
     "categoryTone": "green",
-    "excerpt": "Open the Elite gallery aim screenshot to compare smoothing, field of view and dual aim keys before checkout.",
+    "excerpt": "Open Elite and look at the aim tab. You will see smoothness, FOV, and two aim keys before you buy.",
     "author": "Editorial team",
     "age": "Dec 7, 2026",
     "commentsCount": 0,
     "upvotes": 0,
     "body": [
-      "The aim comparison guide routes shoppers to the Elite PC software gallery. Use the aim settings capture alongside courtyard gameplay stills when you evaluate sight picture and menu layout together."
+      "The aim guide sends you to Elite. Check the aim photo and the courtyard fight shot so you know how the sight looks in a real match."
     ],
     "comments": [],
     "sourceTitle": "Overwatch 2 Aimbot: Comparing Available Options",
@@ -44,16 +44,16 @@ export const forumPosts: ForumPost[] = [
   },
   {
     "slug": "discussion-esp-features",
-    "title": "Where are ESP boxes documented?",
+    "title": "Where do I see ESP boxes?",
     "category": "Gallery",
     "categoryTone": "green",
-    "excerpt": "Player boxes, skeletons and hero names appear on the Elite visuals menu screenshot linked from the ESP feature guide.",
+    "excerpt": "Boxes, skeletons, and hero names are on the Elite visuals tab photo in the ESP guide.",
     "author": "Editorial team",
     "age": "Dec 7, 2026",
     "commentsCount": 0,
     "upvotes": 0,
     "body": [
-      "ESP features for Overwatch 2 on this site are shown on the visuals tab capture in the Elite product gallery, with health, distance and ultimate charge listed on the same product card."
+      "ESP for OW2 on this site is on the visuals tab in the Elite gallery. Health, distance, and ult charge are on that same photo."
     ],
     "comments": [],
     "sourceTitle": "Overwatch 2 ESP: Exploring Available Features",
@@ -61,16 +61,16 @@ export const forumPosts: ForumPost[] = [
   },
   {
     "slug": "discussion-complete-comparison",
-    "title": "Is there one comparison for every product?",
+    "title": "Is there one list for every product?",
     "category": "Product questions",
     "categoryTone": "blue",
-    "excerpt": "The complete product comparison table lists Elite plus every utility with links to each detail page.",
+    "excerpt": "The full comparison post lists Elite and every utility with a link to each page.",
     "author": "Editorial team",
     "age": "Dec 7, 2026",
     "commentsCount": 0,
     "upvotes": 0,
     "body": [
-      "Use the complete hacks comparison article when you want Elite, HWID Spoofer, UGC and Skin Changer in a single matrix before opening checkout."
+      "Use the complete comparison article when you want Elite, HWID Spoofer, UGC, and Skin Changer in one table before you open checkout."
     ],
     "comments": [],
     "sourceTitle": "Overwatch 2 Hacks: A Complete Product Comparison",
@@ -78,16 +78,16 @@ export const forumPosts: ForumPost[] = [
   },
   {
     "slug": "discussion-buy-pc-hacks",
-    "title": "Which on-site pages handle PC checkout?",
+    "title": "Where do I click Buy on PC?",
     "category": "Product questions",
     "categoryTone": "blue",
-    "excerpt": "Buy from Elite or utility detail pages on overwatch2hacks.com so product names match checkout.",
+    "excerpt": "Buy from the Elite or utility page on this site so the name matches checkout.",
     "author": "Editorial team",
     "age": "Dec 7, 2026",
     "commentsCount": 0,
     "upvotes": 0,
     "body": [
-      "The where to buy guide explains that gameplay software checkout lives on Elite while each utility keeps its own Buy now flow from the utilities hub."
+      "The where-to-buy guide says fight software checks out on Elite. Each utility has its own Buy now button on its page."
     ],
     "comments": [],
     "sourceTitle": "Where to Buy Overwatch 2 Hacks for PC",

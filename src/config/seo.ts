@@ -1,8 +1,10 @@
 import { t } from '../i18n';
-import { SITE_DOMAIN as INDEXNOW_HOST_NAME } from './site';
+import { SITE_DOMAIN as INDEXNOW_HOST_NAME, SITE_URL } from './site';
 import { getPageSeoEntry } from './pageSeo';
 
-export const SITE_ORIGIN = `https://${t.site.domain}`;
+/** Canonical origin for metadata, sitemaps, and JSON-LD. Override at build via PUBLIC_SITE_ORIGIN. */
+export const SITE_ORIGIN =
+  (import.meta.env.PUBLIC_SITE_ORIGIN as string | undefined)?.replace(/\/$/, '') || SITE_URL;
 
 export const DEFAULT_OG_IMAGE = '/images/blog/zadeyo-overwatch2-1-visuals.webp';
 

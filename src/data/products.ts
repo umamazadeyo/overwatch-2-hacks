@@ -60,43 +60,43 @@ export const heroSlides: ProductSlide[] = [
   {
     "caption": "Player ESP",
     "alt": "Overwatch 2 visual settings preview",
-    "captionDesc": "Inspect the visuals panel alongside the gameplay previews.",
+    "captionDesc": "See the visuals tab next to gameplay shots.",
     "src": "/images/blog/zadeyo-overwatch2-1-visuals.webp"
   },
   {
     "caption": "Aimbot",
     "alt": "Overwatch 2 aim settings preview",
-    "captionDesc": "Examine the aim panel in the Overwatch 2 product gallery.",
+    "captionDesc": "See the aim tab photo in the gallery.",
     "src": "/images/blog/zadeyo-overwatch2-2-aimbot.webp"
   },
   {
     "caption": "Miscellaneous settings",
     "alt": "Overwatch 2 menu overview preview",
-    "captionDesc": "Find the separate miscellaneous tab in the software gallery.",
+    "captionDesc": "Misc settings sit on their own tab.",
     "src": "/images/blog/zadeyo-overwatch2-3-misc.webp"
   },
   {
     "caption": "Training bay",
     "alt": "Overwatch 2 practice range preview",
-    "captionDesc": "Compare the HUD against the pale background of the training bay.",
+    "captionDesc": "Training map shot — easy to see the HUD.",
     "src": "/images/blog/icy-hangar-training-bay-hud.webp"
   },
   {
     "caption": "Havana",
     "alt": "Overwatch 2 payload maps preview",
-    "captionDesc": "See the street lighting in the Havana payload screenshot.",
+    "captionDesc": "Havana night shot for map lighting.",
     "src": "/images/blog/havana-night-payload-showdown.webp"
   },
   {
     "caption": "Courtyard",
     "alt": "Overwatch 2 sight picture preview",
-    "captionDesc": "Look through the gold sight in the courtyard image.",
+    "captionDesc": "Courtyard shot through the gold sight.",
     "src": "/images/blog/crisp-gold-sight-sci-fi-courtyard-1.webp"
   },
   {
     "caption": "PC gameplay",
     "alt": "Overwatch 2 hero perspective preview",
-    "captionDesc": "Browse the first-person gameplay stills in the gallery.",
+    "captionDesc": "First-person gameplay stills.",
     "src": "/images/blog/overwatch1.webp"
   }
 ];
@@ -105,7 +105,7 @@ export const productPages: ProductPage[] = [
     "slug": "elite",
     "title": "Overwatch 2 PC Software",
     "subtitle": "Aim and visual menus",
-    "desc": "Compare the Overwatch 2 aimbot, ESP and miscellaneous menu screenshots in one gallery.",
+    "desc": "Aim, ESP, and misc menu photos are all on one Elite page.",
     "name": "Elite",
     "kind": "tier",
     "category": "Aim and visual menus",
@@ -115,47 +115,47 @@ export const productPages: ProductPage[] = [
       "Primary and secondary aim keys",
       "Player boxes, skeletons and hero names",
       "Health, distance and ultimate charge",
-      "Save and load configurations"
+      "Save and load your settings"
     ],
     "more": 0,
     "images": [
       {
         "caption": "Aimbot",
         "alt": "Overwatch 2 aim settings preview",
-        "captionDesc": "Examine the aim panel in the Overwatch 2 product gallery.",
+        "captionDesc": "See the aim tab photo in the gallery.",
         "src": "/images/blog/zadeyo-overwatch2-2-aimbot.webp"
       },
       {
         "caption": "Player ESP",
         "alt": "Overwatch 2 visual settings preview",
-        "captionDesc": "Inspect the visuals panel alongside the gameplay previews.",
+        "captionDesc": "See the visuals tab next to gameplay shots.",
         "src": "/images/blog/zadeyo-overwatch2-1-visuals.webp"
       },
       {
         "caption": "Miscellaneous settings",
         "alt": "Overwatch 2 menu overview preview",
-        "captionDesc": "Find the separate miscellaneous tab in the software gallery.",
+        "captionDesc": "Misc settings sit on their own tab.",
         "src": "/images/blog/zadeyo-overwatch2-3-misc.webp"
       }
     ],
     "overview": {
       "title": "Aim and visual menus",
       "paragraphs": [
-        "Compare the Overwatch 2 aimbot, ESP and miscellaneous menu screenshots in one gallery."
+        "Aim, ESP, and misc menu photos are all on one Elite page."
       ]
     },
     "acquisition": {
-      "title": "Access Overwatch 2 PC Software",
+      "title": "How to get Elite",
       "steps": [
         {
           "num": "01",
-          "title": "Review the listing",
-          "desc": "Check the product name and access options."
+          "title": "Read the page",
+          "desc": "Check the product name and what the photos show."
         },
         {
           "num": "02",
-          "title": "Open checkout",
-          "desc": "Continue from the Buy now button on this page."
+          "title": "Buy",
+          "desc": "Click Buy now on this same page."
         }
       ]
     },
@@ -164,12 +164,12 @@ export const productPages: ProductPage[] = [
       "Visual settings screenshot",
       "Miscellaneous settings screenshot"
     ],
-    "goodToKnow": "The gallery includes separate screenshots for aim and visual settings.",
-    "limitations": "Check the seller’s listing for the current product specifications.",
+    "goodToKnow": "The gallery has separate aim and visuals photos.",
+    "limitations": "Read the seller page for the latest specs.",
     "systemRequirements": [
       {
         "icon": "reqWindows",
-        "text": "Check the PC requirements on the linked product listing."
+        "text": "PC requirements are on the linked seller page."
       }
     ],
     "body": [
@@ -179,7 +179,7 @@ export const productPages: ProductPage[] = [
       },
       {
         "type": "p",
-        "text": "Compare the Overwatch 2 aimbot, ESP and miscellaneous menu screenshots in one gallery."
+        "text": "Aim, ESP, and misc menu photos are all on one Elite page."
       }
     ],
     "relatedBlogSlugs": [
@@ -195,62 +195,62 @@ export const productPages: ProductPage[] = [
     "slug": "hwid-spoofer",
     "title": "HWID Spoofer",
     "subtitle": "Hardware ID utility",
-    "desc": "Review the standalone hardware ID utility and its dedicated checkout.",
+    "desc": "HWID helper with its own page and checkout.",
     "name": "HWID Spoofer",
     "kind": "utility",
     "category": "Hardware ID utility",
     "badge": "PC",
     "features": [
-      "Hardware ID profile tools",
-      "Identifier checks",
-      "Compatibility checklist",
-      "Dedicated utility checkout"
+      "HWID profile tools",
+      "ID checks",
+      "PC checklist",
+      "Separate checkout page"
     ],
     "more": 0,
     "images": [
       {
         "caption": "Training bay",
         "alt": "Overwatch 2 practice range preview",
-        "captionDesc": "Compare the HUD against the pale background of the training bay.",
+        "captionDesc": "Training map shot — easy to see the HUD.",
         "src": "/images/blog/icy-hangar-training-bay-hud.webp"
       },
       {
         "caption": "Havana",
         "alt": "Overwatch 2 payload maps preview",
-        "captionDesc": "See the street lighting in the Havana payload screenshot.",
+        "captionDesc": "Havana night shot for map lighting.",
         "src": "/images/blog/havana-night-payload-showdown.webp"
       }
     ],
     "overview": {
       "title": "Hardware ID utility",
       "paragraphs": [
-        "Review the standalone hardware ID utility and its dedicated checkout."
+        "HWID helper with its own page and checkout."
       ]
     },
     "acquisition": {
-      "title": "Access HWID Spoofer",
+      "title": "How to get HWID Spoofer",
       "steps": [
         {
           "num": "01",
-          "title": "Review the listing",
-          "desc": "Check the product name and access options."
+          "title": "Read the page",
+          "desc": "Check the product name and what the photos show."
         },
         {
           "num": "02",
-          "title": "Open checkout",
-          "desc": "Continue from the Buy now button on this page."
+          "title": "Buy",
+          "desc": "Click Buy now on this same page."
         }
       ]
     },
     "fullFeatures": [
       "Hardware ID utility"
     ],
-    "goodToKnow": "This utility has its own product listing.",
-    "limitations": "Check the seller’s listing for the current product specifications.",
+    "goodToKnow": "This tool has its own page — not mixed with Elite.",
+    "limitations": "Read the seller page for the latest specs.",
     "systemRequirements": [
       {
         "icon": "reqWindows",
-        "text": "Check the PC requirements on the linked product listing."
+        "text": "PC requirements are on the linked seller page."
       }
     ],
     "body": [
@@ -260,7 +260,7 @@ export const productPages: ProductPage[] = [
       },
       {
         "type": "p",
-        "text": "Review the standalone hardware ID utility and its dedicated checkout."
+        "text": "HWID helper with its own page and checkout."
       }
     ],
     "relatedBlogSlugs": [
@@ -273,62 +273,62 @@ export const productPages: ProductPage[] = [
     "slug": "ugc",
     "title": "UGC",
     "subtitle": "Account support utility",
-    "desc": "Browse the UGC account support listing and its access option.",
+    "desc": "Account help tool with its own page.",
     "name": "UGC",
     "kind": "utility",
     "category": "Account support utility",
     "badge": "PC",
     "features": [
-      "Account support workflows",
-      "Case documentation",
-      "Progress tracking",
-      "One-time access option"
+      "Account help steps",
+      "Notes for your case",
+      "Track progress",
+      "One checkout page"
     ],
     "more": 0,
     "images": [
       {
         "caption": "Training bay",
         "alt": "Overwatch 2 practice range preview",
-        "captionDesc": "Compare the HUD against the pale background of the training bay.",
+        "captionDesc": "Training map shot — easy to see the HUD.",
         "src": "/images/blog/icy-hangar-training-bay-hud.webp"
       },
       {
         "caption": "Havana",
         "alt": "Overwatch 2 payload maps preview",
-        "captionDesc": "See the street lighting in the Havana payload screenshot.",
+        "captionDesc": "Havana night shot for map lighting.",
         "src": "/images/blog/havana-night-payload-showdown.webp"
       }
     ],
     "overview": {
       "title": "Account support utility",
       "paragraphs": [
-        "Browse the UGC account support listing and its access option."
+        "Account help tool with its own page."
       ]
     },
     "acquisition": {
-      "title": "Access UGC",
+      "title": "How to get UGC",
       "steps": [
         {
           "num": "01",
-          "title": "Review the listing",
-          "desc": "Check the product name and access options."
+          "title": "Read the page",
+          "desc": "Check the product name and what the photos show."
         },
         {
           "num": "02",
-          "title": "Open checkout",
-          "desc": "Continue from the Buy now button on this page."
+          "title": "Buy",
+          "desc": "Click Buy now on this same page."
         }
       ]
     },
     "fullFeatures": [
       "Account support utility"
     ],
-    "goodToKnow": "This utility has its own product listing.",
-    "limitations": "Check the seller’s listing for the current product specifications.",
+    "goodToKnow": "This tool has its own page — not mixed with Elite.",
+    "limitations": "Read the seller page for the latest specs.",
     "systemRequirements": [
       {
         "icon": "reqWindows",
-        "text": "Check the PC requirements on the linked product listing."
+        "text": "PC requirements are on the linked seller page."
       }
     ],
     "body": [
@@ -338,7 +338,7 @@ export const productPages: ProductPage[] = [
       },
       {
         "type": "p",
-        "text": "Browse the UGC account support listing and its access option."
+        "text": "Account help tool with its own page."
       }
     ],
     "relatedBlogSlugs": [
@@ -350,62 +350,62 @@ export const productPages: ProductPage[] = [
     "slug": "unlock-all",
     "title": "Skin Changer",
     "subtitle": "Cosmetic utility",
-    "desc": "Explore the separate cosmetic utility and open its product listing.",
+    "desc": "Cosmetic tool on its own page.",
     "name": "Skin Changer",
     "kind": "utility",
     "category": "Cosmetic utility",
     "badge": "PC",
     "features": [
-      "Hero appearance previews",
-      "Cosmetic selection",
-      "Loadout management",
-      "Standalone cosmetic access"
+      "Preview hero looks",
+      "Pick cosmetics",
+      "Manage loadouts",
+      "Separate checkout page"
     ],
     "more": 0,
     "images": [
       {
         "caption": "Training bay",
         "alt": "Overwatch 2 practice range preview",
-        "captionDesc": "Compare the HUD against the pale background of the training bay.",
+        "captionDesc": "Training map shot — easy to see the HUD.",
         "src": "/images/blog/icy-hangar-training-bay-hud.webp"
       },
       {
         "caption": "Havana",
         "alt": "Overwatch 2 payload maps preview",
-        "captionDesc": "See the street lighting in the Havana payload screenshot.",
+        "captionDesc": "Havana night shot for map lighting.",
         "src": "/images/blog/havana-night-payload-showdown.webp"
       }
     ],
     "overview": {
       "title": "Cosmetic utility",
       "paragraphs": [
-        "Explore the separate cosmetic utility and open its product listing."
+        "Cosmetic tool on its own page."
       ]
     },
     "acquisition": {
-      "title": "Access Skin Changer",
+      "title": "How to get Skin Changer",
       "steps": [
         {
           "num": "01",
-          "title": "Review the listing",
-          "desc": "Check the product name and access options."
+          "title": "Read the page",
+          "desc": "Check the product name and what the photos show."
         },
         {
           "num": "02",
-          "title": "Open checkout",
-          "desc": "Continue from the Buy now button on this page."
+          "title": "Buy",
+          "desc": "Click Buy now on this same page."
         }
       ]
     },
     "fullFeatures": [
       "Cosmetic utility"
     ],
-    "goodToKnow": "This utility has its own product listing.",
-    "limitations": "Check the seller’s listing for the current product specifications.",
+    "goodToKnow": "This tool has its own page — not mixed with Elite.",
+    "limitations": "Read the seller page for the latest specs.",
     "systemRequirements": [
       {
         "icon": "reqWindows",
-        "text": "Check the PC requirements on the linked product listing."
+        "text": "PC requirements are on the linked seller page."
       }
     ],
     "body": [
@@ -415,7 +415,7 @@ export const productPages: ProductPage[] = [
       },
       {
         "type": "p",
-        "text": "Explore the separate cosmetic utility and open its product listing."
+        "text": "Cosmetic tool on its own page."
       }
     ],
     "relatedBlogSlugs": [
@@ -442,4 +442,4 @@ export function getAllCheatSlugs() {
   return cheatPages.map((p) => p.slug);
 }
 
-export const productHub = {path: PRODUCT_BASE,title:'Overwatch 2 software catalog',subtitle:'PC software and standalone utilities',description:'Compare the gameplay software with separate utility listings.',buyUrl:checkoutPath('ow2')};
+export const productHub = {path: PRODUCT_BASE,title:'Overwatch 2 products',subtitle:'PC fight software and extra tools',description:'Elite has the menus. Utilities each have their own page.',buyUrl:checkoutPath('ow2')};

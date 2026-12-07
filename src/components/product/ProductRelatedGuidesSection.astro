@@ -21,7 +21,7 @@ const { posts, productName } = Astro.props;
         <SectionHeader
           eyebrow="Guides"
           title={`Learn more about ${productName}`}
-          desc="Explore related software previews and catalog guides."
+          desc="Blog posts that link back to these photos and the catalog."
           titleId="related-guides-heading"
         />
 
@@ -33,7 +33,7 @@ const { posts, productName } = Astro.props;
 
         <div class="mt-12 flex justify-start lg:justify-center">
           <Button as="a" href={ROUTES.blog} variant="outline" class="rounded-full">
-            Browse all guides
+            Read all guides
             <Icon name="arrowRight" size={17} />
           </Button>
         </div>

@@ -26,6 +26,8 @@ export const PATH_REDIRECTS = new Map([
   ['/blog/pc-product-comparison/', '/blog/overwatch-2-hacks-complete-product-comparison/'],
   ['/blog/havana-payload-preview', '/blog/overwatch-2-wallhack-product-features/'],
   ['/blog/havana-payload-preview/', '/blog/overwatch-2-wallhack-product-features/'],
+  ['/contact', '/support/'],
+  ['/contact/', '/support/'],
   ['/products/overwatch-2-cheats/utilities', '/products/overwatch-2-cheats/utilities/'],
   ['/products/overwatch-2-cheats', '/products/overwatch-2-cheats/'],
   ['/products/overwatch-2-cheats/account-recovery', '/products/overwatch-2-cheats/ugc/'],

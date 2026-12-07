@@ -21,19 +21,18 @@ const calloutLabels = ['A', 'B', 'C', 'D', 'E', 'F'];
 >
   <div class="mx-auto max-w-6xl px-5 md:px-6">
     <header class="product-experience__header">
-      <p class="product-experience__eyebrow">Experience</p>
+      <p class="product-experience__eyebrow">Photos</p>
       <h2 id="product-experience-title" class="product-experience__title">
-        In the client · After you buy
+        What the gallery shows
       </h2>
       <p class="product-experience__subtitle">
-        Use the screenshots above for {productName}—below is what each layer means and how access works
-        after checkout.
+        Each photo below is from {productName}. On the right is how you buy after you pick this page.
       </p>
     </header>
 
     <div class="product-experience__grid">
       <div class="product-experience__column product-experience__column--preview">
-        <h3 class="product-experience__column-head" id="product-experience-preview-label">In-game layers</h3>
+        <h3 class="product-experience__column-head" id="product-experience-preview-label">Gallery shots</h3>
         <ul class="product-experience__callouts list-none p-0" aria-labelledby="product-experience-preview-label">
           {
             images.map((slide, index) => (
@@ -42,7 +41,7 @@ const calloutLabels = ['A', 'B', 'C', 'D', 'E', 'F'];
                   {calloutLabels[index] ?? '·'}
                 </span>
                 <div class="product-experience__callout-body">
-                  <span class="product-experience__callout-tag">Layer {calloutLabels[index] ?? index + 1}</span>
+                  <span class="product-experience__callout-tag">Photo {calloutLabels[index] ?? index + 1}</span>
                   <h3 class="product-experience__callout-title">{slide.caption}</h3>
                   <p class="product-experience__callout-desc">{slide.captionDesc}</p>
                 </div>
@@ -53,9 +52,9 @@ const calloutLabels = ['A', 'B', 'C', 'D', 'E', 'F'];
       </div>
 
       <div class="product-experience__divider" aria-hidden="true">
-        <span class="product-experience__divider-cap product-experience__divider-cap--top">Preview</span>
+        <span class="product-experience__divider-cap product-experience__divider-cap--top">Photos</span>
         <span class="product-experience__divider-line" />
-        <span class="product-experience__divider-cap product-experience__divider-cap--bottom">Access</span>
+        <span class="product-experience__divider-cap product-experience__divider-cap--bottom">Buy</span>
       </div>
 
       <aside

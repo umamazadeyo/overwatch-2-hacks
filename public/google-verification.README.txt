@@ -1,0 +1,9 @@
+Google Search Console HTML-file verification
+============================================
+
+Place the exact file Google gives you in this folder (public/), for example:
+
+  public/google1234567890abcdef.html
+
+Rebuild and deploy. The file is copied to dist/ root and served as a static asset.
+Do not rename the file. Do not add site chrome or wrappers.

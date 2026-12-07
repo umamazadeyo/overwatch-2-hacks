@@ -6,59 +6,59 @@ export interface PageSeoEntry {
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/": {
     "title": "Overwatch 2 Hacks for PC | Aimbot & ESP",
-    "description": "Compare Overwatch 2 cheat software for PC. Explore the aimbot and player ESP screenshots, then open the product details for a closer look."
+    "description": "PC menu photos for aim and ESP. Open a product page, then buy from that same page."
   },
   "/products/overwatch-2-cheats/": {
     "title": "Overwatch 2 Cheats Catalog | PC Software & Utilities",
-    "description": "Browse the software catalog and select a product to see its features and screenshots."
+    "description": "Elite plus HWID, UGC, and Skin Changer. Each product has its own page."
   },
   "/products/overwatch-2-cheats/utilities/": {
     "title": "PC Utility Comparison | HWID, UGC & Cosmetics",
-    "description": "Compare the three standalone utilities by purpose and open the corresponding product details."
+    "description": "Three helper tools — pick the one that fits, then open its product page."
   },
   "/faq/": {
     "title": "Overwatch 2 Hacks FAQ | PC Products & Features",
-    "description": "Frequently asked questions about overwatch 2 hacks, PC products, features, aimbot and ESP listings, and the product catalog."
+    "description": "Short answers about PC products, Elite menus, aim, ESP, and the catalog."
   },
   "/forum/": {
     "title": "Overwatch 2 Community | Product Discussions",
-    "description": "Browse community questions about PC software, product screenshots and the catalog."
+    "description": "Quick threads that point to blog guides and product photos."
   },
   "/blog/": {
     "title": "Overwatch 2 Product Guides | Aim & Visual Previews",
-    "description": "Review PC software screenshots and compare catalog options."
+    "description": "Easy-read guides with links to Elite photos and the catalog."
   },
   "/support/": {
     "title": "Contact Overwatch 2 Product Support",
-    "description": "Find checkout help, Discord support and answers to common product questions."
+    "description": "Discord, FAQ, and what to put in a support message."
   },
   "/about/": {
     "title": "About Overwatch 2 Hacks",
-    "description": "Overwatch 2 software, gameplay galleries and product guides for PC."
+    "description": "PC Overwatch 2 products, menu photos, and short guides."
   },
   "/terms/": {
     "title": "Terms & Conditions",
-    "description": "Terms for using the catalog and accessing third-party product listings."
+    "description": "Rules for using this site and buying through linked checkout."
   },
   "/privacy/": {
     "title": "Privacy Policy",
-    "description": "How this website uses contact information, analytics and cookies."
+    "description": "What we collect on this site and how we use it."
   },
   "/products/overwatch-2-cheats/elite/": {
     "title": "Overwatch 2 PC Software | Product Details",
-    "description": "Compare the Overwatch 2 aimbot, ESP and miscellaneous menu screenshots in one gallery."
+    "description": "Aim, ESP, and misc menu photos on one Elite page."
   },
   "/products/overwatch-2-cheats/hwid-spoofer/": {
     "title": "HWID Spoofer | Product Details",
-    "description": "Review the standalone hardware ID utility and its dedicated checkout."
+    "description": "HWID helper with its own page and checkout."
   },
   "/products/overwatch-2-cheats/ugc/": {
     "title": "UGC | Product Details",
-    "description": "Browse the UGC account support listing and its access option."
+    "description": "Account help tool with its own page."
   },
   "/products/overwatch-2-cheats/unlock-all/": {
     "title": "Skin Changer | Product Details",
-    "description": "Explore the separate cosmetic utility and open its product listing."
+    "description": "Cosmetic tool on its own page."
   }
 };
 export function normalizeSeoPath(pathname: string): string {

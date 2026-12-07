@@ -1,29 +1,86 @@
-# Search Console workflow (overwatch2hacks.com)
+# Google Search Console (overwatch2hacks.com)
 
-You verify the domain at your DNS provider—no HTML meta tags in the repo.
+Production canonical origin: `https://overwatch2hacks.com` (see `PUBLIC_SITE_ORIGIN` in SEO-REPORT.md).
 
-## Setup (once)
+## 1. Create the URL-prefix property
 
-1. Open [Google Search Console](https://search.google.com/search-console) and add the **domain** property for `overwatch2hacks.com` if it is not already there.
-2. Under **Sitemaps**, submit: `https://overwatch2hacks.com/sitemap.xml`
-3. Repeat in [Bing Webmaster Tools](https://www.bing.com/webmasters) if you use Bing.
+1. Open [Google Search Console](https://search.google.com/search-console).
+2. Click **Add property**.
+3. Choose **URL prefix** and enter: `https://overwatch2hacks.com/`
+4. Do not use a `workers.dev` URL as the primary property if the custom domain is live.
 
-## Monthly tune (15 minutes)
+## 2. Verify ownership
 
-1. Search Console → **Performance** → **Search results**.
-2. Sort by **Impressions** (last 28 days).
-3. For each query that already maps to a page on your site, open the matching path in [`src/config/pageSeo.ts`](../src/config/pageSeo.ts).
-4. Adjust `title` and `description` so the primary query appears naturally in the title (keep under ~60 characters for the title where possible).
-5. Deploy. Allow 1–2 weeks before judging click-through changes.
+Supported methods:
 
-## Path cheat sheet
+### DNS (recommended for custom domain)
 
-| Common query intent | Edit path in `pageSeo.ts` |
-| ------------------- | ------------------------- |
-| Overwatch 2 cheats (broad) | `/` |
-| PC software catalog | `/products/overwatch-2-cheats/` |
-| aim and visual previews | `/blog/aimbot-menu/`, `/blog/player-esp-gallery/` |
-| hwid, skin changer | `/products/overwatch-2-cheats/utilities/` |
-| purchase / refund | `/terms/`, `/contact/` |
+Follow Google’s DNS TXT record instructions at your domain registrar.
 
-Product and blog article pages still use their own titles from content; add entries to `PAGE_SEO` only when you want a fixed override for a specific pathname.
+### HTML meta tag (optional)
+
+1. Copy the `content` value from Search Console’s HTML tag method.
+2. Set at **build time** (Cloudflare dashboard → Workers → Settings → Variables, or CI env):
+
+   `PUBLIC_GOOGLE_SITE_VERIFICATION=<your-token>`
+
+3. Rebuild and deploy. Confirm the tag appears in the homepage HTML source.
+
+### HTML file upload
+
+1. Download the verification file from Search Console (e.g. `google123abcd.html`).
+2. Place it in `public/` at the repo root (no renaming).
+3. Rebuild and deploy. Open `https://overwatch2hacks.com/google123abcd.html` and confirm the file body matches Google’s expected string.
+
+Do not commit real verification tokens to git unless your policy allows it; prefer dashboard secrets.
+
+## 3. Submit the sitemap
+
+1. Search Console → **Sitemaps**.
+2. Submit: `https://overwatch2hacks.com/sitemap.xml`
+3. After deploy, confirm **Success** and URL count matches `npm run build` output.
+
+## 4. Inspect the homepage
+
+1. **URL inspection** → enter `https://overwatch2hacks.com/`
+2. Confirm Google can fetch the URL and sees indexable HTML (title, description, canonical).
+
+## 5. Live URL test
+
+1. From URL inspection, run **Test live URL**.
+2. Review rendered HTML for main content, FAQ block, and product links.
+
+## 6. Request indexing (important URLs)
+
+Request indexing only after verification succeeds:
+
+- `https://overwatch2hacks.com/`
+- `https://overwatch2hacks.com/products/overwatch-2-cheats/`
+- `https://overwatch2hacks.com/products/overwatch-2-cheats/elite/`
+- `https://overwatch2hacks.com/blog/`
+- `https://overwatch2hacks.com/faq/`
+
+## 7. Monitoring
+
+- **Pages** → indexing and canonical reports.
+- **Core Web Vitals** (field data lags).
+- **Security issues** and **Manual actions** (should be empty).
+
+## 8. Bing (optional)
+
+[Bing Webmaster Tools](https://www.bing.com/webmasters) — add site and submit the same sitemap URL.
+
+## Local verification before deploy
+
+```bash
+npm run build
+npm start
+# separate terminal:
+npm run validate:seo:local
+```
+
+Production (read-only, after deploy):
+
+```bash
+npm run validate:seo
+```

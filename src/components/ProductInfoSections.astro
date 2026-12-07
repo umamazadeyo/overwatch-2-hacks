@@ -66,7 +66,7 @@ const isProductPage = Boolean(overview);
         <div>
           <div class="mb-2 flex items-center gap-2 text-xs font-semibold uppercase">
             <Icon name="shield" size={16} />
-            Important limitations
+            Before you buy
           </div>
           <p class="text-sm text-muted-foreground">{product.limitations}</p>
         </div>
@@ -78,7 +78,7 @@ const isProductPage = Boolean(overview);
         <div class="space-y-4">
           <Card>
             <CardHeader class="flex-row items-center justify-between space-y-0">
-              <CardTitle class="text-base normal-case">Complete feature list</CardTitle>
+              <CardTitle class="text-base normal-case">Full feature list</CardTitle>
               <Badge>{totalFeatures} total</Badge>
             </CardHeader>
             <CardContent>
@@ -120,8 +120,8 @@ const isProductPage = Boolean(overview);
       <Card>
         <CardHeader class="flex-row items-center justify-between space-y-0">
           <div>
-            <p class="text-xs font-semibold uppercase">Included capabilities</p>
-            <CardTitle class="text-lg normal-case">Complete feature list</CardTitle>
+            <p class="text-xs font-semibold uppercase">On this page</p>
+            <CardTitle class="text-lg normal-case">Full feature list</CardTitle>
           </div>
           <Badge>{totalFeatures} total</Badge>
         </CardHeader>

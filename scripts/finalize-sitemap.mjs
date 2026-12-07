@@ -1,9 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { SITE_URL } from '../src/config/site.ts';
 
 const root = process.cwd();
 const dist = path.join(root, 'dist');
 const source = path.join(dist, 'sitemap-0.xml');
+
+const siteOrigin = (process.env.PUBLIC_SITE_ORIGIN || SITE_URL).replace(/\/$/, '');
 
 if (!fs.existsSync(source)) {
   console.error('finalize-sitemap: dist/sitemap-0.xml not found — run astro build first.');
@@ -41,7 +44,7 @@ fs.writeFileSync(path.join(dist, 'sitemap.xml'), formatted, 'utf8');
 const indexXml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
-    <loc>https://overwatch2hacks.com/sitemap.xml</loc>
+    <loc>${siteOrigin}/sitemap.xml</loc>
     <lastmod>${new Date().toISOString().slice(0, 10)}</lastmod>
   </sitemap>
 </sitemapindex>
@@ -49,4 +52,15 @@ const indexXml = `<?xml version="1.0" encoding="UTF-8"?>
 fs.writeFileSync(path.join(dist, 'sitemap-index.xml'), indexXml, 'utf8');
 fs.writeFileSync(path.join(dist, 'sitemap-0.xml'), formatted, 'utf8');
 
-console.log(`Sitemap finalized: ${urlCount} URLs → dist/sitemap.xml`);
+const robotsTxt = `User-agent: *
+Allow: /
+
+Disallow: /go/
+
+Sitemap: ${siteOrigin}/sitemap.xml
+
+# RSS: ${siteOrigin}/rss.xml
+`;
+fs.writeFileSync(path.join(dist, 'robots.txt'), robotsTxt, 'utf8');
+
+console.log(`Sitemap finalized: ${urlCount} URLs → dist/sitemap.xml (origin: ${siteOrigin})`);

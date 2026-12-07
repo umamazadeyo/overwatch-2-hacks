@@ -19,8 +19,8 @@ const { product } = Astro.props;
   <div class="mx-auto max-w-6xl px-5">
     <SectionHeader
       eyebrow="At a glance"
-      title="Key capabilities"
-      desc={`What ${product.name} focuses on before you open the full module list.`}
+      title="Main points"
+      desc={`Quick list for ${product.name} before you read everything below.`}
       titleId="product-highlights-title"
     />
 
@@ -37,14 +37,14 @@ const { product } = Astro.props;
     {
       product.more > 0 && (
         <p class="product-detail__text-center mt-6 text-sm text-muted-foreground">
-          Plus {product.more} additional modules in the operator portal—see the full list below.
+          Plus {product.more} more items listed below.
         </p>
       )
     }
 
     <div class="product-detail__inline-row mt-8 flex flex-wrap gap-3">
       <Button type="button" data-scroll-target="product-features" variant="outline" size="sm" class="rounded-full">
-        All modules
+        Full list
         <Icon name="chevronDown" size={16} />
       </Button>
       <Button as="a" href={product.buyUrl} variant="primary" size="sm" class="rounded-full">
