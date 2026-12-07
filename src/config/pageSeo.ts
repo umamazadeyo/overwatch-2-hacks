@@ -10,7 +10,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
   "/products/overwatch-2-cheats/": {
     "title": "Overwatch 2 Cheats Catalog | PC Software & Utilities",
-    "description": "Elite PC software with aim and ESP menus, plus HWID Spoofer. Each product has its own page."
+    "description": "Four catalog cards: Aimbot, Player ESP, Configuration on Elite, plus HWID Spoofer."
   },
   "/products/overwatch-2-cheats/utilities/": {
     "title": "HWID Spoofer | PC Utility",

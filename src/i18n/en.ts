@@ -71,7 +71,7 @@ export const en: Translations = {
         "features": {
       "eyebrow": "Features",
       "title": "Overwatch 2 software features",
-      "subtitle": "What you see in the Elite menu photos — aim, ESP, and save/load.",
+      "subtitle": "Four equal panels matching the Elite aim, visuals, and misc photos — plus what each toggle does.",
       "items": [
           {
               "title": "Aimbot",
@@ -85,8 +85,7 @@ export const en: Translations = {
               "bullets": [
                   "Primary and secondary aim keys",
                   "Bone pick and target priority on the aim tab"
-              ],
-              "bento": "sm:col-span-2 lg:col-span-6 lg:row-span-2 lg:col-start-1 lg:row-start-1"
+              ]
           },
           {
               "title": "Player ESP",
@@ -100,8 +99,7 @@ export const en: Translations = {
               "bullets": [
                   "Player boxes and skeletons",
                   "Ultimate charge readout"
-              ],
-              "bento": "lg:col-span-3 lg:col-start-7 lg:row-start-1"
+              ]
           },
           {
               "title": "Configuration",
@@ -111,7 +109,10 @@ export const en: Translations = {
                   "Profiles",
                   "Menu keys"
               ],
-              "bento": "lg:col-span-3 lg:col-start-10 lg:row-start-1"
+              "bullets": [
+                  "Save and load config",
+                  "Menu hotkeys on the misc tab"
+              ]
           },
           {
               "title": "Hero status",
@@ -119,29 +120,13 @@ export const en: Translations = {
               "desc": "Health, distance, and ult charge sit on the same visuals menu. Use them to pick fights.",
               "tags": [
                   "Health",
-                  "Distance"
+                  "Distance",
+                  "Ult charge"
               ],
-              "bento": "lg:col-span-4 lg:col-start-7 lg:row-start-2"
-          },
-          {
-              "title": "World visuals",
-              "subtitle": "Gameplay gallery context",
-              "desc": "Map shots (Havana, training bay, courtyard) sit next to menu photos so you know how ESP looks in a real fight.",
-              "tags": [
-                  "Gallery",
-                  "Maps"
-              ],
-              "bento": "lg:col-span-3 lg:col-start-11 lg:row-start-2"
-          },
-          {
-              "title": "Field of view",
-              "subtitle": "Aim panel tuning",
-              "desc": "FOV and smoothness are on the same aim tab. Tweak both together when you set up duels.",
-              "tags": [
-                  "FOV",
-                  "Aim panel"
-              ],
-              "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-3"
+              "bullets": [
+                  "Health and distance readouts",
+                  "Ultimate charge on the visuals menu"
+              ]
           }
       ]
   },
@@ -236,7 +221,7 @@ export const en: Translations = {
   "products": {
       "eyebrow": "Catalog",
       "title": "Overwatch 2 products and utilities",
-      "subtitle": "Elite for menus. HWID Spoofer has its own checkout page.",
+      "subtitle": "2×2 grid: Aimbot, Player ESP, HWID Spoofer, and Configuration. Elite menus or HWID checkout on each card.",
       "viewAll": "View all products",
       "get": "Buy now",
       "explore": "View details",

@@ -100,6 +100,95 @@ export const heroSlides: ProductSlide[] = [
     "src": "/images/blog/overwatch1.webp"
   }
 ];
+/** Homepage and catalog grid — four 2×2 cards; detail pages stay on Elite + HWID. */
+export interface CatalogCardProduct {
+  slug: string;
+  title: string;
+  subtitle: string;
+  desc: string;
+  features: string[];
+  more: number;
+  badge: string;
+  label: string;
+  icon: IconName;
+  detailSlug: string;
+  buyUrl: string;
+  variant?: ProductPage['variant'];
+}
+
+export const catalogCards: CatalogCardProduct[] = [
+  {
+    slug: 'aimbot',
+    title: 'Aimbot',
+    subtitle: 'Smoothing, FOV and aim keys',
+    desc: 'Aim tab settings on Elite: two keys, smoothness, FOV, bone pick, and target priority.',
+    features: [
+      'Primary and secondary aim keys',
+      'Smoothness and FOV sliders',
+      'Bone pick and target priority',
+    ],
+    more: 0,
+    badge: 'PC',
+    label: 'Elite menus',
+    icon: 'crosshair',
+    detailSlug: 'elite',
+    buyUrl: checkoutForSlug('elite'),
+    variant: 'popular',
+  },
+  {
+    slug: 'player-esp',
+    title: 'Player ESP',
+    subtitle: 'Boxes, skeletons and hero names',
+    desc: 'Visuals tab on Elite: player boxes, skeletons, names, health, distance, and ult charge.',
+    features: [
+      'Player boxes and skeletons',
+      'Hero names on screen',
+      'Health, distance and ultimate charge',
+    ],
+    more: 0,
+    badge: 'PC',
+    label: 'Elite menus',
+    icon: 'eye',
+    detailSlug: 'elite',
+    buyUrl: checkoutForSlug('elite'),
+  },
+  {
+    slug: 'hwid-spoofer',
+    title: 'HWID Spoofer',
+    subtitle: 'Hardware ID utility',
+    desc: 'HWID helper with its own page and checkout — separate from Elite fight menus.',
+    features: [
+      'HWID profile tools',
+      'ID checks',
+      'PC checklist',
+      'Separate checkout page',
+    ],
+    more: 0,
+    badge: 'PC',
+    label: 'Utility',
+    icon: 'systemUtility',
+    detailSlug: 'hwid-spoofer',
+    buyUrl: checkoutForSlug('hwid-spoofer'),
+  },
+  {
+    slug: 'configuration',
+    title: 'Configuration',
+    subtitle: 'Save and load profiles',
+    desc: 'Misc tab on Elite: save and load configs and set menu hotkeys — see the misc screenshot.',
+    features: [
+      'Save and load settings',
+      'Menu hotkeys',
+      'Same Elite checkout as aim and ESP',
+    ],
+    more: 0,
+    badge: 'PC',
+    label: 'Elite menus',
+    icon: 'settings',
+    detailSlug: 'elite',
+    buyUrl: checkoutForSlug('elite'),
+  },
+];
+
 export const productPages: ProductPage[] = [
   {
     "slug": "elite",
@@ -288,4 +377,4 @@ export function getAllCheatSlugs() {
   return cheatPages.map((p) => p.slug);
 }
 
-export const productHub = {path: PRODUCT_BASE,title:'Overwatch 2 products',subtitle:'Elite combat software and HWID Spoofer',description:'Elite has aim and ESP menus. HWID Spoofer is the only separate utility on this site.',buyUrl:checkoutPath('ow2')};
+export const productHub = {path: PRODUCT_BASE,title:'Overwatch 2 products',subtitle:'Aimbot, ESP, configuration on Elite — plus HWID Spoofer',description:'Four catalog cards in a 2×2 grid. Three map to Elite menu photos; HWID Spoofer has its own page.',buyUrl:checkoutPath('ow2')};
