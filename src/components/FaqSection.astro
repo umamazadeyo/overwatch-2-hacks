@@ -22,13 +22,14 @@ interface Props {
   contentAlign?: 'left' | 'center';
   id?: string;
   class?: string;
+  hideHeader?: boolean;
 }
 
 const {
   items,
   eyebrow = 'FAQ',
-  title = 'Common questions',
-  subtitle = 'Quick answers about products and checkout.',
+  title = 'Product questions',
+  subtitle = 'Elite, utilities, checkout, and PC requirements.',
   titleId = 'faq-heading',
   showFilters = false,
   filterTopics,
@@ -36,6 +37,7 @@ const {
   contentAlign = 'center',
   id: sectionId,
   class: className,
+  hideHeader = false,
 } = Astro.props;
 
 const topicLabels: Record<FaqTopic, string> = {
@@ -54,18 +56,23 @@ const filters = filterTopics ?? (['all', 'plans', 'esp', 'scripts', 'products'] 
 <section
   id={sectionId}
   class:list={['py-16 md:py-24', className]}
-  aria-labelledby={titleId}
+  aria-labelledby={hideHeader ? undefined : titleId}
+  aria-label={hideHeader ? 'FAQ list' : undefined}
   data-faq-section={showFilters ? '' : undefined}
 >
   <div class="mx-auto max-w-6xl px-5">
     <div class:list={[contentAlign === 'center' && 'mx-auto max-w-3xl', contentAlign === 'left' && 'product-detail__narrow max-w-3xl']}>
-    <SectionHeader
-      eyebrow={eyebrow}
-      title={title}
-      desc={subtitle}
-      titleId={titleId}
-      centered={centered}
-    />
+    {
+      !hideHeader && (
+        <SectionHeader
+          eyebrow={eyebrow}
+          title={title}
+          desc={subtitle}
+          titleId={titleId}
+          centered={centered}
+        />
+      )
+    }
 
     {
       showFilters && (

@@ -23,7 +23,7 @@ const faqs = getAllFaqs();
     webPageSchema({
       name: 'Overwatch 2 Hacks FAQ — Products & PC Catalog',
       description:
-        'Short answers about PC products, Elite menus, aim, ESP, and the catalog.',
+        'Overwatch 2 PC products, Elite aim and ESP, utilities, and catalog shopping.',
       url: '/faq/',
     }),
     faqPageSchema(
@@ -42,14 +42,14 @@ const faqs = getAllFaqs();
       <div class="mt-6">
         <SectionHeader
           level="h1"
-          eyebrow="Help"
-          title="Overwatch 2 FAQ"
-          desc="Plain answers about PC products, aim, ESP photos, and picking a page from the catalog."
+          eyebrow="FAQ"
+          title="Overwatch 2 product FAQ"
+          desc="Elite aim and ESP, utilities, Windows PC, and which catalog page to open."
           titleId="faq-page-title"
         />
       </div>
     </div>
   </section>
 
-  <SiteFaqSection items={faqs} variant="full" titleId="faq-page-list" />
+  <SiteFaqSection items={faqs} variant="full" titleId="faq-page-list" hideHeader />
 </BaseLayout>

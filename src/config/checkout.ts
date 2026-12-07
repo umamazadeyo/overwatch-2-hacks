@@ -13,9 +13,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
   ow2: 'overwatch-2',
-  skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
-  ugc: 'ugc',
 };
 
 export const CHECKOUT_SLUG_TO_PRODUCT = Object.fromEntries(
@@ -33,13 +31,8 @@ export const PRIMARY_CHECKOUT_PATH = GENERAL_CTA_URL;
 /** Map internal product slugs to checkout redirect paths. */
 export function checkoutForSlug(slug: string): string {
   switch (slug) {
-    case 'unlock-all':
-      return checkoutPath('skinChanger');
     case 'hwid-spoofer':
       return 'https://zadeyo.com/go/UMAMA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo';
-    case 'ugc':
-    case 'account-recovery':
-      return checkoutPath('ugc');
     case 'lite':
     case 'pro':
     case 'elite':
@@ -64,14 +57,8 @@ export function resolveCheckoutHref(href: string): string {
   if (href.includes('%2Fproducts%2Fcloud-dma') || href.includes('/products/cloud-dma')) {
     return checkoutPath('ow2');
   }
-  if (href.includes('%2Fproducts%2Fskin-changer') || href.includes('/products/skin-changer')) {
-    return checkoutPath('skinChanger');
-  }
   if (href.includes('%2Fproducts%2Fhwid-spoofer') || href.includes('/products/hwid-spoofer')) {
     return checkoutPath('hwidSpoofer');
-  }
-  if (href.includes('%2Fproducts%2Fugc') || href.includes('/products/ugc')) {
-    return checkoutPath('ugc');
   }
   if (href.includes('%2Fproducts%2Foverwatch-2') || href.includes('/products/overwatch-2')) {
     return checkoutPath('ow2');

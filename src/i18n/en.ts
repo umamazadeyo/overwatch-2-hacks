@@ -148,7 +148,7 @@ export const en: Translations = {
   "whyUs": {
       "eyebrow": "Why shop here",
       "title": "Clear pages before you buy",
-      "subtitle": "Real menu photos, separate utility pages, and short blog guides on one site.",
+      "subtitle": "Menu photos, separate utility pages, and blog guides on one site.",
       "usLabel": "This catalog",
       "otherLabel": "Typical listings",
       "rows": [
@@ -158,11 +158,11 @@ export const en: Translations = {
           },
           {
               "title": "Utilities with separate checkout",
-              "desc": "HWID, UGC, and Skin Changer each have their own page and checkout."
+              "desc": "HWID Spoofer has its own page and checkout, separate from Elite."
           },
           {
               "title": "Product comparison guides",
-              "desc": "Fifteen short blog posts explain Elite and every utility in plain words."
+              "desc": "Fifteen blog posts cover Elite and HWID Spoofer."
           },
           {
               "title": "Discord listed on support",
@@ -176,14 +176,14 @@ export const en: Translations = {
               "desc": "Elite with aim and ESP photos"
           },
           {
-              "value": "3",
-              "title": "Utility listings",
-              "desc": "HWID, UGC and Skin Changer detail pages"
+              "value": "1",
+              "title": "Utility listing",
+              "desc": "HWID Spoofer detail page"
           },
           {
               "value": "15",
               "title": "Buyer guides",
-              "desc": "Easy-read guides on the blog"
+              "desc": "Product guides on the blog"
           }
       ]
   },
@@ -236,7 +236,7 @@ export const en: Translations = {
   "products": {
       "eyebrow": "Catalog",
       "title": "Overwatch 2 products and utilities",
-      "subtitle": "Elite for menus. Three utilities, each with its own checkout page.",
+      "subtitle": "Elite for menus. HWID Spoofer has its own checkout page.",
       "viewAll": "View all products",
       "get": "Buy now",
       "explore": "View details",
@@ -245,9 +245,9 @@ export const en: Translations = {
   "blog": {
       "eyebrow": "Blog",
       "title": "Overwatch 2 product guides",
-      "subtitle": "Short guides before you buy.",
+      "subtitle": "Guides on products, aim, ESP, and checkout.",
       "latestTitle": "Overwatch 2 guides",
-      "latestSubtitle": "Easy reads on aim, ESP, and picking a product.",
+      "latestSubtitle": "Aim, ESP, and picking a product from the catalog.",
       "filterAll": "All articles",
       "sortLabel": "Sort by",
       "sortNewest": "Newest first",
@@ -326,7 +326,7 @@ export const en: Translations = {
               "title": "Overwatch 2 Hacks for Windows PC: Product Comparison",
               "tag": "Product comparison",
               "image": "/images/blog/icy-hangar-training-bay-hud.webp",
-              "desc": "All overwatch 2 hacks here are PC listings. Elite for menus. Three utilities with their own pages.",
+              "desc": "All overwatch 2 hacks here are PC listings. Elite for menus. HWID Spoofer as the separate utility.",
               "date": "Nov 30, 2026",
               "readTime": "3 min read"
             },
@@ -353,7 +353,7 @@ export const en: Translations = {
               "title": "OW2 Hacks: Exploring Available Product Options",
               "tag": "Catalog",
               "image": "/images/blog/overwatch3.webp",
-              "desc": "OW2 hacks on this site: Elite plus HWID, UGC, and Skin Changer. All linked from the catalog.",
+              "desc": "OW2 hacks on this site: Elite plus HWID Spoofer. Both linked from the catalog.",
               "date": "Nov 27, 2026",
               "readTime": "3 min read"
             },
@@ -362,7 +362,7 @@ export const en: Translations = {
               "title": "OW2 Cheats for PC: Comparing Available Tools",
               "tag": "Catalog",
               "image": "/images/blog/overwatch2.webp",
-              "desc": "OW2 cheats for PC: Elite fight tool plus three utility tools. Each tool is its own page.",
+              "desc": "OW2 cheats for PC: Elite fight software plus HWID Spoofer. Each has its own page.",
               "date": "Nov 26, 2026",
               "readTime": "3 min read"
             },
@@ -371,7 +371,7 @@ export const en: Translations = {
               "title": "Overwatch 2 Hacks: A Complete Product Comparison",
               "tag": "Product comparison",
               "image": "/images/blog/zadeyo-overwatch2-1-visuals.webp",
-              "desc": "Every overwatch 2 hack product on this site in one table: Elite and all utilities.",
+              "desc": "Every overwatch 2 hack product on this site in one table: Elite and HWID Spoofer.",
               "date": "Nov 25, 2026",
               "readTime": "4 min read"
             },
@@ -512,7 +512,7 @@ export const en: Translations = {
       {
         "icon": "navFaq",
         "title": "Read the FAQ",
-        "desc": "Short answers about products and checkout.",
+        "desc": "Products, checkout, and PC requirements.",
         "linkLabel": "View all FAQ",
         "href": "/faq/"
       },
@@ -542,13 +542,13 @@ export const en: Translations = {
   },
   "faq": {
     "eyebrow": "FAQ",
-    "title": "Common product questions",
-    "subtitle": "Short answers about PC products, aim, ESP, and the catalog.",
+    "title": "Overwatch 2 product questions",
+    "subtitle": "Elite aim and ESP, utilities, Windows PC, and the catalog.",
     "items": [
       {
         "num": "1",
         "q": "What Overwatch 2 hacks do you sell?",
-        "a": "Elite is the main PC software with aim and ESP menus in the photo gallery. HWID Spoofer, UGC, and Skin Changer are separate tools with their own pages."
+        "a": "Elite is the main PC software with aim and ESP menus in the photo gallery. HWID Spoofer is the only separate utility, with its own page."
       },
       {
         "num": "2",
@@ -568,7 +568,7 @@ export const en: Translations = {
       {
         "num": "5",
         "q": "Which product should I pick?",
-        "a": "Want aim and ESP menus? Pick Elite. Need only a helper tool? Pick HWID Spoofer, UGC, or Skin Changer from the catalog."
+        "a": "Want aim and ESP menus? Pick Elite. Need only a HWID tool? Pick HWID Spoofer from the catalog."
       },
       {
         "num": "6",
@@ -583,12 +583,12 @@ export const en: Translations = {
       {
         "num": "8",
         "q": "Where is the full product list?",
-        "a": "Open Products on this site. Every item has its own link and photos or short description."
+        "a": "Open Products on this site. Every item has its own link, photos, and product details."
       }
     ]
   },
   "footer": {
-    "tagline": "PC Overwatch 2 products, menu photos, and short guides.",
+    "tagline": "PC Overwatch 2 products, menu photos, and product guides.",
     "explore": "Explore",
     "exploreLinks": [
       {
@@ -627,12 +627,12 @@ export const en: Translations = {
   "legalPages": {
     "about": {
       "title": "About Overwatch 2 Hacks",
-      "description": "PC Overwatch 2 products, menu photos, and short guides.",
+      "description": "PC Overwatch 2 products, menu photos, and product guides.",
       "sections": [
         {
           "heading": "Our catalog",
           "paragraphs": [
-            "This site lists Elite PC software and three utilities. Each product has its own page with photos or a short description."
+            "This site lists Elite PC software and HWID Spoofer. Each product has its own page with photos and details."
           ]
         },
         {

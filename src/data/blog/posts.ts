@@ -4,7 +4,7 @@ export const blogPosts: BlogPostFull[] = [
     "slug": "best-overwatch-2-hacks-comparing-options",
     "seoTitle": "Best Overwatch 2 Hacks — Compare Options",
     "title": "Best Overwatch 2 Hacks: Comparing Available Options",
-    "desc": "See what overwatch 2 hacks this site sells. Elite has aim and ESP menus. Other tools are separate pages.",
+    "desc": "See what overwatch 2 hacks this site sells. Elite has aim and ESP menus. HWID Spoofer is the only separate utility.",
     "tag": "Product comparison",
     "image": "/images/blog/overwatch2.webp",
     "imageAlt": "Overwatch 2 gameplay still for hack comparison guides",
@@ -22,7 +22,7 @@ export const blogPosts: BlogPostFull[] = [
       },
       {
         "type": "p",
-        "text": "Other stuff is not mixed in with Elite. Hardware ID help, account help, and cosmetic tools each have their own page on the [utilities hub](/products/overwatch-2-cheats/utilities/)."
+        "text": "HWID Spoofer is not mixed in with Elite. It has its own page on the [utilities hub](/products/overwatch-2-cheats/utilities/) when you only need a hardware ID tool."
       },
       {
         "type": "h2",
@@ -46,14 +46,6 @@ export const blogPosts: BlogPostFull[] = [
           [
             "HWID tool",
             "[HWID Spoofer](/products/overwatch-2-cheats/hwid-spoofer/)"
-          ],
-          [
-            "Account help",
-            "[UGC](/products/overwatch-2-cheats/ugc/)"
-          ],
-          [
-            "Cosmetics",
-            "[Skin Changer](/products/overwatch-2-cheats/unlock-all/)"
           ]
         ]
       },
@@ -73,7 +65,7 @@ export const blogPosts: BlogPostFull[] = [
       },
       {
         "type": "p",
-        "text": "Open the gallery on Elite. Look at the aim tab photo, then visuals, then misc. If that is what you need, stay on Elite. If you only need a utility, open that utility page instead."
+        "text": "Open the gallery on Elite. Look at the aim tab photo, then visuals, then misc. If that is what you need, stay on Elite. If you only need HWID Spoofer, open that page instead."
       },
       {
         "type": "cta",
@@ -108,7 +100,7 @@ export const blogPosts: BlogPostFull[] = [
       },
       {
         "type": "p",
-        "text": "Elite is the PC software with aim and ESP menus. Each utility has its own card and its own Buy now button."
+        "text": "Elite is the PC software with aim and ESP menus. HWID Spoofer has its own card and its own Buy now button."
       },
       {
         "type": "h2",
@@ -128,14 +120,6 @@ export const blogPosts: BlogPostFull[] = [
           [
             "HWID Spoofer",
             "[HWID](/products/overwatch-2-cheats/hwid-spoofer/)"
-          ],
-          [
-            "UGC account help",
-            "[UGC](/products/overwatch-2-cheats/ugc/)"
-          ],
-          [
-            "Skin Changer",
-            "[Skin Changer](/products/overwatch-2-cheats/unlock-all/)"
           ]
         ]
       },
@@ -146,7 +130,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         "type": "cta",
         "title": "Go to products",
-        "text": "Open the catalog and choose Elite or a utility.",
+        "text": "Open the catalog and choose Elite or HWID Spoofer.",
         "href": "/products/overwatch-2-cheats/"
       }
     ]
@@ -155,7 +139,7 @@ export const blogPosts: BlogPostFull[] = [
     "slug": "overwatch-2-cheats-choosing-right-features",
     "seoTitle": "Overwatch 2 Cheats — Pick Features",
     "title": "Overwatch 2 Cheats: Choosing the Right Features",
-    "desc": "Pick overwatch 2 cheat features that match the Elite menu photos or pick a utility if you need something else.",
+    "desc": "Pick overwatch 2 cheat features that match the Elite menu photos or open HWID Spoofer if you need only that tool.",
     "tag": "Features",
     "image": "/images/blog/zadeyo-overwatch2-3-misc.webp",
     "imageAlt": "Misc settings screenshot on Elite product page",
@@ -168,7 +152,7 @@ export const blogPosts: BlogPostFull[] = [
       },
       {
         "type": "p",
-        "text": "Want aim help and on-screen info? That is [Elite](/products/overwatch-2-cheats/elite/). Want HWID, account, or skin tools only? Use [utilities](/products/overwatch-2-cheats/utilities/)."
+        "text": "Want aim help and on-screen info? That is [Elite](/products/overwatch-2-cheats/elite/). Want a HWID tool only? Use [HWID Spoofer](/products/overwatch-2-cheats/hwid-spoofer/) or the [utilities hub](/products/overwatch-2-cheats/utilities/)."
       },
       {
         "type": "h2",
@@ -194,7 +178,7 @@ export const blogPosts: BlogPostFull[] = [
       },
       {
         "type": "p",
-        "text": "[HWID Spoofer](/products/overwatch-2-cheats/hwid-spoofer/) is for hardware ID. [UGC](/products/overwatch-2-cheats/ugc/) is account support. [Skin Changer](/products/overwatch-2-cheats/unlock-all/) is cosmetics. Do not buy those if you only wanted aim menus."
+        "text": "[HWID Spoofer](/products/overwatch-2-cheats/hwid-spoofer/) is for hardware ID only. Do not buy it if you only wanted aim menus on Elite."
       },
       {
         "type": "cta",
@@ -396,7 +380,7 @@ export const blogPosts: BlogPostFull[] = [
     "slug": "overwatch-2-hacks-windows-pc-product-comparison",
     "seoTitle": "Overwatch 2 Hacks for Windows PC",
     "title": "Overwatch 2 Hacks for Windows PC: Product Comparison",
-    "desc": "All overwatch 2 hacks here are PC listings. Elite for menus. Three utilities with their own pages.",
+    "desc": "All overwatch 2 hacks here are PC listings. Elite for menus. HWID Spoofer as the separate utility.",
     "tag": "Product comparison",
     "image": "/images/blog/icy-hangar-training-bay-hud.webp",
     "imageAlt": "Training bay HUD in product gallery",
@@ -421,14 +405,6 @@ export const blogPosts: BlogPostFull[] = [
           [
             "HWID Spoofer",
             "Hardware ID tool"
-          ],
-          [
-            "UGC",
-            "Account support"
-          ],
-          [
-            "Skin Changer",
-            "Cosmetics"
           ]
         ]
       },
@@ -438,7 +414,7 @@ export const blogPosts: BlogPostFull[] = [
       },
       {
         "type": "p",
-        "text": "Elite has menu photos. Utilities have short feature lists."
+        "text": "Elite has menu photos. HWID Spoofer lists its features on its own page."
       },
       {
         "type": "cta",
@@ -487,7 +463,7 @@ export const blogPosts: BlogPostFull[] = [
     "slug": "overwatch-2-cheat-software-comparing-features",
     "seoTitle": "Compare Overwatch 2 Cheat Software",
     "title": "Overwatch 2 Cheat Software: Comparing Product Features",
-    "desc": "Elite is the only fight software with menu photos. Utilities are separate listings.",
+    "desc": "Elite is the fight software with menu photos. HWID Spoofer is the only separate listing.",
     "tag": "Features",
     "image": "/images/blog/overwatch1.webp",
     "imageAlt": "Gameplay still on Overwatch 2 product page",
@@ -504,7 +480,7 @@ export const blogPosts: BlogPostFull[] = [
       },
       {
         "type": "p",
-        "text": "[Utilities](/products/overwatch-2-cheats/utilities/) = HWID, UGC, or skins. Each has its own checkout."
+        "text": "[HWID Spoofer](/products/overwatch-2-cheats/hwid-spoofer/) = hardware ID helper with its own checkout."
       },
       {
         "type": "h2",
@@ -530,7 +506,7 @@ export const blogPosts: BlogPostFull[] = [
     "slug": "ow2-hacks-exploring-product-options",
     "seoTitle": "OW2 Hacks — Product List",
     "title": "OW2 Hacks: Exploring Available Product Options",
-    "desc": "OW2 hacks on this site: Elite plus HWID, UGC, and Skin Changer. All linked from the catalog.",
+    "desc": "OW2 hacks on this site: Elite plus HWID Spoofer. Both linked from the catalog.",
     "tag": "Catalog",
     "image": "/images/blog/overwatch3.webp",
     "imageAlt": "Catalog guide image for OW2 hacks",
@@ -539,15 +515,13 @@ export const blogPosts: BlogPostFull[] = [
     "body": [
       {
         "type": "h2",
-        "text": "Four names to know"
+        "text": "Two names to know"
       },
       {
         "type": "ul",
         "items": [
           "Elite — aim and ESP menus",
-          "HWID Spoofer",
-          "UGC",
-          "Skin Changer"
+          "HWID Spoofer"
         ]
       },
       {
@@ -566,7 +540,7 @@ export const blogPosts: BlogPostFull[] = [
     "slug": "ow2-cheats-pc-comparing-tools",
     "seoTitle": "OW2 Cheats for PC — Tools",
     "title": "OW2 Cheats for PC: Comparing Available Tools",
-    "desc": "OW2 cheats for PC: Elite fight tool plus three utility tools. Each tool is its own page.",
+    "desc": "OW2 cheats for PC: Elite fight software plus HWID Spoofer. Each has its own page.",
     "tag": "Catalog",
     "image": "/images/blog/overwatch2.webp",
     "imageAlt": "OW2 PC tools comparison image",
@@ -579,11 +553,11 @@ export const blogPosts: BlogPostFull[] = [
       },
       {
         "type": "p",
-        "text": "Fight tool: [Elite](/products/overwatch-2-cheats/elite/). Other tools on [utilities](/products/overwatch-2-cheats/utilities/)."
+        "text": "Fight software: [Elite](/products/overwatch-2-cheats/elite/). HWID helper: [HWID Spoofer](/products/overwatch-2-cheats/hwid-spoofer/) or the [utilities hub](/products/overwatch-2-cheats/utilities/)."
       },
       {
         "type": "p",
-        "text": "Elite shows menu pictures. Utilities show a short feature list."
+        "text": "Elite shows menu pictures. HWID Spoofer lists features on its page."
       },
       {
         "type": "cta",
@@ -597,7 +571,7 @@ export const blogPosts: BlogPostFull[] = [
     "slug": "overwatch-2-hacks-complete-product-comparison",
     "seoTitle": "All Overwatch 2 Hacks Compared",
     "title": "Overwatch 2 Hacks: A Complete Product Comparison",
-    "desc": "Every overwatch 2 hack product on this site in one table: Elite and all utilities.",
+    "desc": "Every overwatch 2 hack product on this site in one table: Elite and HWID Spoofer.",
     "tag": "Product comparison",
     "image": "/images/blog/zadeyo-overwatch2-1-visuals.webp",
     "imageAlt": "ESP menu in full product comparison",
@@ -625,16 +599,6 @@ export const blogPosts: BlogPostFull[] = [
             "HWID Spoofer",
             "Hardware ID",
             "[HWID](/products/overwatch-2-cheats/hwid-spoofer/)"
-          ],
-          [
-            "UGC",
-            "Account help",
-            "[UGC](/products/overwatch-2-cheats/ugc/)"
-          ],
-          [
-            "Skin Changer",
-            "Cosmetics",
-            "[Skin](/products/overwatch-2-cheats/unlock-all/)"
           ]
         ]
       },
@@ -654,7 +618,7 @@ export const blogPosts: BlogPostFull[] = [
     "slug": "overwatch-2-cheats-finding-right-product",
     "seoTitle": "Find the Right OW2 Cheat",
     "title": "Overwatch 2 Cheats: Finding the Right Product for Your Needs",
-    "desc": "Pick overwatch 2 cheats in one step: menus on Elite, or a utility if that is all you need.",
+    "desc": "Pick overwatch 2 cheats in one step: menus on Elite, or HWID Spoofer if that is all you need.",
     "tag": "Buying guide",
     "image": "/images/blog/zadeyo-overwatch2-2-aimbot.webp",
     "imageAlt": "Aim menu when picking a product",
@@ -669,9 +633,7 @@ export const blogPosts: BlogPostFull[] = [
         "type": "ul",
         "items": [
           "Need aim + ESP menus → Elite",
-          "Need HWID → HWID Spoofer",
-          "Need account help → UGC",
-          "Need skins → Skin Changer"
+          "Need HWID → HWID Spoofer"
         ]
       },
       {
@@ -690,7 +652,7 @@ export const blogPosts: BlogPostFull[] = [
     "slug": "overwatch-2-hacks-features-product-options",
     "seoTitle": "OW2 Hack Features Explained",
     "title": "Overwatch 2 Hacks: Exploring Features and Product Options",
-    "desc": "Walk Elite aim, visuals, and misc photos. Then open a utility page only if you need that tool.",
+    "desc": "Walk Elite aim, visuals, and misc photos. Open HWID Spoofer only if you need that tool.",
     "tag": "Features",
     "image": "/images/blog/zadeyo-overwatch2-3-misc.webp",
     "imageAlt": "Misc tab for save and load configs",
@@ -731,7 +693,7 @@ export const blogPosts: BlogPostFull[] = [
       },
       {
         "type": "p",
-        "text": "Need something else? [Utilities](/products/overwatch-2-cheats/utilities/) for HWID, UGC, or skins."
+        "text": "Need a HWID tool? Open [HWID Spoofer](/products/overwatch-2-cheats/hwid-spoofer/)."
       },
       {
         "type": "cta",

@@ -70,7 +70,7 @@ export const forumPosts: ForumPost[] = [
     "commentsCount": 0,
     "upvotes": 0,
     "body": [
-      "Use the complete comparison article when you want Elite, HWID Spoofer, UGC, and Skin Changer in one table before you open checkout."
+      "Use the complete comparison article when you want Elite and HWID Spoofer in one table before you open checkout."
     ],
     "comments": [],
     "sourceTitle": "Overwatch 2 Hacks: A Complete Product Comparison",

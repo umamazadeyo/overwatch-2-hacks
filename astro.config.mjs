@@ -17,6 +17,9 @@ export default defineConfig({
     '/blog/pc-product-comparison/': '/blog/overwatch-2-hacks-complete-product-comparison/',
     '/blog/havana-payload-preview/': '/blog/overwatch-2-wallhack-product-features/',
     '/contact/': '/support/',
+    '/products/overwatch-2-cheats/ugc/': '/products/overwatch-2-cheats/',
+    '/products/overwatch-2-cheats/unlock-all/': '/products/overwatch-2-cheats/',
+    '/products/overwatch-2-cheats/account-recovery/': '/products/overwatch-2-cheats/',
   },
   compressHTML: true,
   prefetch: {

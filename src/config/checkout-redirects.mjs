@@ -1,21 +1,22 @@
+const CATALOG_URL = 'https://overwatch2hacks.com/products/overwatch-2-cheats/';
+
 /** Checkout destinations keyed by internal product id (no affiliate codes). */
 export const CHECKOUT_URLS = {
   ow2: 'https://zadeyo.com/products/overwatch-2',
-  skinChanger: 'https://zadeyo.com/products/skin-changer',
   hwidSpoofer: 'https://zadeyo.com/products/hwid-spoofer',
-  ugc: 'https://zadeyo.com/products/ugc',
 };
 
 /** Checkout paths → external product URLs (used by Node serve + Astro middleware). */
 export const CHECKOUT_PATH_REDIRECTS = new Map([
   ['/go/overwatch-2', CHECKOUT_URLS.ow2],
   ['/go/overwatch-2/', CHECKOUT_URLS.ow2],
-  ['/go/skin-changer', CHECKOUT_URLS.skinChanger],
-  ['/go/skin-changer/', CHECKOUT_URLS.skinChanger],
   ['/go/hwid-spoofer', CHECKOUT_URLS.hwidSpoofer],
   ['/go/hwid-spoofer/', CHECKOUT_URLS.hwidSpoofer],
-  ['/go/ugc', CHECKOUT_URLS.ugc],
-  ['/go/ugc/', CHECKOUT_URLS.ugc],
+  // Retired product slugs → catalog
+  ['/go/skin-changer', CATALOG_URL],
+  ['/go/skin-changer/', CATALOG_URL],
+  ['/go/ugc', CATALOG_URL],
+  ['/go/ugc/', CATALOG_URL],
 ]);
 
 export function resolveCheckoutPathRedirect(pathname) {

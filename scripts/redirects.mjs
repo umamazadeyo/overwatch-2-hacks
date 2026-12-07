@@ -30,8 +30,12 @@ export const PATH_REDIRECTS = new Map([
   ['/contact/', '/support/'],
   ['/products/overwatch-2-cheats/utilities', '/products/overwatch-2-cheats/utilities/'],
   ['/products/overwatch-2-cheats', '/products/overwatch-2-cheats/'],
-  ['/products/overwatch-2-cheats/account-recovery', '/products/overwatch-2-cheats/ugc/'],
-  ['/products/overwatch-2-cheats/account-recovery/', '/products/overwatch-2-cheats/ugc/'],
+  ['/products/overwatch-2-cheats/account-recovery', '/products/overwatch-2-cheats/'],
+  ['/products/overwatch-2-cheats/account-recovery/', '/products/overwatch-2-cheats/'],
+  ['/products/overwatch-2-cheats/ugc', '/products/overwatch-2-cheats/'],
+  ['/products/overwatch-2-cheats/ugc/', '/products/overwatch-2-cheats/'],
+  ['/products/overwatch-2-cheats/unlock-all', '/products/overwatch-2-cheats/'],
+  ['/products/overwatch-2-cheats/unlock-all/', '/products/overwatch-2-cheats/'],
 ]);
 
 /** Paths that should not receive a forced trailing slash. */

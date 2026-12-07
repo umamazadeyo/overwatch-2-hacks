@@ -30,8 +30,8 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'products',
     icon: 'faqProductsPage',
     q: 'What Overwatch 2 hacks do you sell?',
-    a: 'Elite is the main PC software with aim and ESP menus in the photo gallery. HWID Spoofer, UGC, and Skin Changer are separate tools with their own pages.',
-    aHtml: `Elite is the main PC software with aim and ESP menus in the photo gallery. HWID Spoofer, UGC, and Skin Changer are separate tools with their own pages. Open <a href="${productsUrl}">Products</a> to see each one.`,
+    a: 'Elite is the main PC software with aim and ESP menus in the photo gallery. HWID Spoofer is the only separate utility, with its own page.',
+    aHtml: `Elite is the main PC software with aim and ESP menus in the photo gallery. HWID Spoofer is the only separate utility, with its own page. Open <a href="${productsUrl}">Products</a> to see each one.`,
   },
   {
     id: 'overwatch-2-hacks-for-pc',
@@ -46,8 +46,8 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'products',
     icon: 'faqComparePlans',
     q: 'What should I look for when I pick features?',
-    a: 'Open Elite and look at the aim tab and visuals tab photos. If you only need HWID, account help, or cosmetics, open that utility instead.',
-    aHtml: `Open <a href="${eliteUrl}">Elite</a> and look at the aim tab and visuals tab photos. If you only need HWID, account help, or cosmetics, open that utility instead.`,
+    a: 'Open Elite and look at the aim tab and visuals tab photos. If you only need a HWID tool, open HWID Spoofer instead.',
+    aHtml: `Open <a href="${eliteUrl}">Elite</a> and look at the aim tab and visuals tab photos. If you only need a HWID tool, open HWID Spoofer instead.`,
   },
   {
     id: 'aimbot-esp-product-features',
@@ -62,8 +62,8 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'products',
     icon: 'faqWhoElite',
     q: 'Which product should I pick?',
-    a: 'Want aim and ESP menus? Pick Elite. Need only a helper tool? Pick HWID Spoofer, UGC, or Skin Changer from the catalog.',
-    aHtml: `Want aim and ESP menus? Pick Elite. Need only a helper tool? Pick HWID Spoofer, UGC, or Skin Changer from the <a href="${productsUrl}">catalog</a>.`,
+    a: 'Want aim and ESP menus? Pick Elite. Need only a HWID tool? Pick HWID Spoofer from the catalog.',
+    aHtml: `Want aim and ESP menus? Pick Elite. Need only a HWID tool? Pick HWID Spoofer from the <a href="${productsUrl}">catalog</a>.`,
   },
   {
     id: 'windows-pc-compatibility',
@@ -86,8 +86,8 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'products',
     icon: 'navFaq',
     q: 'Where is the full product list?',
-    a: 'Open Products on this site. Every item has its own link and photos or short description.',
-    aHtml: `Open <a href="${productsUrl}">Products</a> on this site. Every item has its own link and photos or short description.`,
+    a: 'Open Products on this site. Every item has its own link, photos, and product details.',
+    aHtml: `Open <a href="${productsUrl}">Products</a> on this site. Every item has its own link, photos, and product details.`,
   },
 ];
 
@@ -109,8 +109,8 @@ export const getBlogFaqs = (tag: string, _slug: string) => {
 export const compareRows = [];
 export const SITE_FAQ_SECTION_COPY = {
   eyebrow: 'FAQ',
-  title: 'Common product questions',
-  subtitle: 'Short answers about PC products, aim, ESP, and the catalog.',
+  title: 'Overwatch 2 product questions',
+  subtitle: 'Elite aim and ESP, utilities, Windows PC, and the full catalog.',
 } as const;
 
 export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = ['all', 'products', 'esp', 'setup'];
@@ -118,8 +118,8 @@ export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = ['all', 'products', 'esp', 'se
 /** Section copy when FAQ list is scoped to the current page (not /faq/). */
 export const CONTEXTUAL_FAQ_SECTION_COPY = {
   eyebrow: 'FAQ',
-  title: 'Questions about this page',
-  subtitle: 'Quick answers here. Open the FAQ page for the full list.',
+  title: 'Product questions',
+  subtitle: 'See the FAQ page for every topic.',
 } as const;
 
 export function faqFilterTopicsForItems(items: SiteFaqItem[]): FaqTopic[] {
