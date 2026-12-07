@@ -1,8 +1,8 @@
 # SEO & production readiness report
 
 **Site:** [overwatch2hacks.com](https://overwatch2hacks.com)  
-**Stack:** Astro 7 static build → `dist/` → Cloudflare Workers static assets (`wrangler.jsonc`)  
-**Canonical origin:** `https://overwatch2hacks.com` (`src/config/site.ts`, overridable with `PUBLIC_SITE_ORIGIN` at build time)  
+**Stack:** Astro 7 static build → `dist/` → Cloudflare Worker + static assets (`worker/index.mjs`, `wrangler.jsonc`)  
+**Canonical origin:** `https://overwatch2hacks.com` only (`scripts/build.mjs` sets `PUBLIC_SITE_ORIGIN`; rejects `workers.dev`)  
 **Report date:** 2026-12-07  
 
 ---
@@ -20,6 +20,9 @@
 | `@astrojs/sitemap` + `scripts/finalize-sitemap.mjs` | `dist/sitemap.xml`, `dist/robots.txt` aligned to `SITE_ORIGIN` |
 | `scripts/serve.mjs` | Local production-like server (redirects, 404, cache headers) |
 | `scripts/validate-seo.mjs` | Automated SEO regression checks |
+| `worker/index.mjs` | Serves `dist/`; adds `X-Robots-Tag: noindex` on `*.workers.dev` preview hosts |
+
+**Workers.dev preview:** Canonical tags, sitemaps, JSON-LD, and `robots.txt` never use `workers.dev`. Preview URLs get `X-Robots-Tag: noindex` on every response; crawling is not blocked.
 
 **Dota 2 audit:** Project-wide search found **no** `dota` / `Dota` references in source or built HTML (2026-12-07).
 

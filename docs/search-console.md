@@ -1,6 +1,14 @@
 # Google Search Console (overwatch2hacks.com)
 
-Production canonical origin: `https://overwatch2hacks.com` (see `PUBLIC_SITE_ORIGIN` in SEO-REPORT.md).
+Production canonical origin: `https://overwatch2hacks.com` (`PUBLIC_SITE_ORIGIN`, set by `scripts/build.mjs`).
+
+## Cloudflare Workers preview (`*.workers.dev`)
+
+We deploy static assets through Cloudflare Workers. **Do not** set `PUBLIC_SITE_ORIGIN` to a `workers.dev` URL.
+
+- Canonical tags, sitemaps, `robots.txt`, Open Graph, and JSON-LD always use `https://overwatch2hacks.com`.
+- `worker/index.mjs` adds `X-Robots-Tag: noindex` on every response when the request hostname is `*.workers.dev`, so preview URLs should not be indexed. Preview remains fully usable for QA.
+- `robots.txt` still allows crawling; the response header carries the noindex signal.
 
 ## 1. Create the URL-prefix property
 

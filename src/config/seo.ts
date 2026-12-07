@@ -2,9 +2,11 @@ import { t } from '../i18n';
 import { SITE_DOMAIN as INDEXNOW_HOST_NAME, SITE_URL } from './site';
 import { getPageSeoEntry } from './pageSeo';
 
-/** Canonical origin for metadata, sitemaps, and JSON-LD. Override at build via PUBLIC_SITE_ORIGIN. */
+/** Canonical origin for metadata, sitemaps, and JSON-LD. Always overwatch2hacks.com (never workers.dev). */
+const PRODUCTION_ORIGIN = SITE_URL.replace(/\/$/, '');
+
 export const SITE_ORIGIN =
-  (import.meta.env.PUBLIC_SITE_ORIGIN as string | undefined)?.replace(/\/$/, '') || SITE_URL;
+  (import.meta.env.PUBLIC_SITE_ORIGIN as string | undefined)?.replace(/\/$/, '') || PRODUCTION_ORIGIN;
 
 export const DEFAULT_OG_IMAGE = '/images/blog/zadeyo-overwatch2-1-visuals.webp';
 

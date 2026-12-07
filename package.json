@@ -7,8 +7,8 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "deploy": "wrangler deploy",
-    "build": "astro build && node scripts/prune-dist-images.mjs && node scripts/finalize-sitemap.mjs",
+    "deploy": "npm run build && wrangler deploy",
+    "build": "node scripts/build.mjs",
     "check": "astro check",
     "validate:seo": "node scripts/validate-seo.mjs",
     "validate:seo:dist": "node scripts/validate-seo.mjs --from-dist --base https://overwatch2hacks.com",

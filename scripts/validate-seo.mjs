@@ -178,6 +178,12 @@ async function validatePage(url, origin) {
   if (canonical && !canonical.startsWith('https://')) {
     fail(`[canonical] ${url} canonical must be absolute HTTPS: ${canonical}`);
   }
+  if (canonical && /workers\.dev/i.test(canonical)) {
+    fail(`[canonical] ${url} must not use workers.dev: ${canonical}`);
+  }
+  if (fromDist && canonical && !canonical.startsWith(SITE_URL)) {
+    fail(`[canonical] ${url} must use ${SITE_URL}, got ${canonical}`);
+  }
   if (
     !isLocalBase &&
     canonical &&
@@ -258,15 +264,27 @@ async function main() {
     const robotsPath = path.join(distDir, 'robots.txt');
     const sitemapPath = path.join(distDir, 'sitemap.xml');
     if (!fs.existsSync(robotsPath)) fail('[robots.txt] dist/robots.txt missing');
-  else {
+    else {
       const robots = fs.readFileSync(robotsPath, 'utf8');
       if (!/User-agent:/i.test(robots)) fail('[robots.txt] missing User-agent directive');
-      if (!/Sitemap:/i.test(robots)) fail('[robots.txt] missing Sitemap directive');
+      const sm = robots.match(/Sitemap:\s*(\S+)/i);
+      if (!sm) fail('[robots.txt] missing Sitemap directive');
+      else if (sm[1] !== `${SITE_URL}/sitemap.xml`) {
+        fail(`[robots.txt] expected Sitemap: ${SITE_URL}/sitemap.xml, got ${sm[1]}`);
+      }
     }
     if (!fs.existsSync(sitemapPath)) fail('[sitemap.xml] dist/sitemap.xml missing');
     else {
       const xml = fs.readFileSync(sitemapPath, 'utf8');
       sitemapLocs = extractLocs(xml).map(mapFetchUrl);
+      for (const loc of sitemapLocs) {
+        if (/workers\.dev/i.test(loc)) {
+          fail(`[sitemap.xml] must not list workers.dev URL: ${loc}`);
+        }
+        if (!loc.startsWith(SITE_URL)) {
+          fail(`[sitemap.xml] URL must use ${SITE_URL}: ${loc}`);
+        }
+      }
     }
   } else {
     const robotsUrl = joinBase(baseUrl, '/robots.txt');

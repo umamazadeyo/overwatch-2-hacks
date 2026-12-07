@@ -28,7 +28,7 @@ export function websiteSchema() {
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'Overwatch 2 PC software catalog, product galleries and buyer guides.',
+      'Overwatch 2 hacks and cheats for PC with aimbot, player ESP, wallhack and setup guides on overwatch2hacks.com.',
   };
 }
 
@@ -153,6 +153,7 @@ export function productSchema(input: {
     '@type': 'Product',
     name: input.name,
     description: input.description,
+    url: canonicalUrl(input.url),
     sku: input.sku ?? input.url.replace(/\//g, '-'),
     brand: {
       '@type': 'Brand',
@@ -162,6 +163,8 @@ export function productSchema(input: {
     offers: {
       '@type': 'Offer',
       url: offerUrl(input.offerUrl),
+      availability: 'https://schema.org/InStock',
+      itemCondition: 'https://schema.org/NewCondition',
     },
   };
 }

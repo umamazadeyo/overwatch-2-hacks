@@ -4,8 +4,8 @@ export const en: Translations = {
   "site": {
     "name": "Overwatch 2 Hacks",
     "domain": "overwatch2hacks.com",
-    "title": "Overwatch 2 Hacks for PC | Aimbot & ESP",
-    "description": "PC Overwatch 2 product pages with aim and ESP photos. Open Elite or a utility page to see what is listed.",
+    "title": "Overwatch 2 Hacks and Cheats for PC",
+    "description": "Get Overwatch 2 hacks and cheats for PC, featuring aimbot, player ESP, wallhack and other gameplay features. Explore available products, Windows compatibility and setup guides.",
     "discord": "https://discord.com/invite/Vu85F8auQS"
   },
   "nav": [
@@ -39,7 +39,7 @@ export const en: Translations = {
     "eyebrow": "Overwatch 2 on PC",
     "titleLine1": "Overwatch 2",
     "titleLine2": "Overwatch 2 Hacks for PC",
-    "subtitle": "Look at aim and ESP menu photos for PC. Open a product page, then use Buy now on that same page.",
+    "subtitle": "Get Overwatch 2 cheat tools for PC featuring aimbot, player ESP, wallhack and other available features, with detailed product descriptions, compatibility information and simple installation instructions.",
     "ctaPrimary": "View products",
     "ctaDiscord": "Join Discord",
     "modesLabel": "Game modes",

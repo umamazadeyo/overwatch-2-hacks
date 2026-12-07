@@ -5,8 +5,8 @@ export interface PageSeoEntry {
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/": {
-    "title": "Overwatch 2 Hacks for PC | Aimbot & ESP",
-    "description": "PC menu photos for aim and ESP. Open a product page, then buy from that same page."
+    "title": "Overwatch 2 Hacks and Cheats for PC",
+    "description": "Get Overwatch 2 hacks and cheats for PC, featuring aimbot, player ESP, wallhack and other gameplay features. Explore available products, Windows compatibility and setup guides."
   },
   "/products/overwatch-2-cheats/": {
     "title": "Overwatch 2 Cheats Catalog | PC Software & Utilities",

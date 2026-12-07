@@ -7,7 +7,7 @@ import ProductsSection from '../components/ProductsSection.astro';
 import ContentSections from '../components/ContentSections.astro';
 import { t } from '../i18n';
 import { resolvePageSeo } from '../config/seo';
-import { organizationSchema, websiteSchema } from '../utils/schema';
+import { organizationSchema, webPageSchema, websiteSchema } from '../utils/schema';
 import { webpSrc } from '../utils/responsiveImage';
 
 const seo = resolvePageSeo('/');
@@ -17,7 +17,15 @@ const heroLcpImage = webpSrc('/images/blog/zadeyo-overwatch2-1-visuals.webp', 51
 <BaseLayout
   title={seo.title}
   description={seo.description}
-  jsonLd={[websiteSchema(), organizationSchema()]}
+  jsonLd={[
+    websiteSchema(),
+    organizationSchema(),
+    webPageSchema({
+      name: seo.title,
+      description: seo.description,
+      url: '/',
+    }),
+  ]}
 >
   <link
     slot="head"
