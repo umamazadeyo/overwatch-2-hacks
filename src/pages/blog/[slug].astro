@@ -68,7 +68,7 @@ const published = parseBlogDate(post.date);
 ---
 
 <BaseLayout
-  title={pageTitle(post.title)}
+  title={pageTitle(post.seoTitle ?? post.title)}
   description={post.desc}
   ogType="article"
   ogImage={post.image}
@@ -170,7 +170,7 @@ const published = parseBlogDate(post.date);
                   <BlogPostCta
                     title={block.title}
                     html={linkify(block.text)}
-                    href={GENERAL_CTA_URL}
+                    href={normalizeInternalPath(block.href)}
                   />
                 );
               }

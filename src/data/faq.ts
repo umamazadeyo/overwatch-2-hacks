@@ -1,4 +1,5 @@
 import type { IconName } from '../components/icons/types';
+import { PRODUCT_BASE } from '../config/site';
 
 export type FaqTopic =
   | 'all'
@@ -14,79 +15,112 @@ export interface SiteFaqItem {
   topic: FaqTopic;
   icon: IconName;
   q: string;
+  /** Plain-text answer (used for FAQ structured data). */
   a: string;
   aHtml?: string;
   scopes?: string[];
 }
 
+const productsUrl = PRODUCT_BASE;
+const eliteUrl = `${PRODUCT_BASE}elite/`;
+
 export const siteFaqs: SiteFaqItem[] = [
   {
-    id: 'aim-controls',
+    id: 'available-overwatch-2-hacks',
     topic: 'products',
-    icon: 'crosshair',
-    q: 'Which aim controls are shown in the PC software?',
-    a: 'The Aimbot tab shows two aim keys, smoothness, field of view, bone selection and target priority.',
+    icon: 'faqProductsPage',
+    q: 'What are the available Overwatch 2 hacks?',
+    a: 'Overwatch 2 hacks are available in different configurations, with features designed around different gameplay preferences. Explore the available products on our website to compare their features and select the option that matches your requirements.',
+    aHtml: `Overwatch 2 hacks are available in different configurations, with features designed around different gameplay preferences. Explore the <a href="${productsUrl}">available products</a> on our website to compare their features and select the option that matches your requirements.`,
   },
   {
-    id: 'saved-settings',
+    id: 'overwatch-2-hacks-for-pc',
+    topic: 'products',
+    icon: 'faqPlatforms',
+    q: 'Where can I find Overwatch 2 hacks for PC?',
+    a: 'You can explore the available Overwatch 2 products directly through our website. Visit the product section to review the available options and their respective features.',
+    aHtml: `You can explore the available Overwatch 2 products directly through our website. Visit the <a href="${productsUrl}">product section</a> to review the available options and their respective features.`,
+  },
+  {
+    id: 'choosing-cheat-features',
+    topic: 'products',
+    icon: 'faqComparePlans',
+    q: 'What features should I look for when choosing Overwatch 2 cheats?',
+    a: 'Consider the features included in each product, their configuration options, compatibility, and how they align with your individual preferences. Reviewing the available product descriptions makes it easier to compare your options.',
+    aHtml: `Consider the features included in each product, their configuration options, compatibility, and how they align with your individual preferences. Reviewing the <a href="${eliteUrl}">Elite PC software</a> and utility listings makes it easier to compare your options.`,
+  },
+  {
+    id: 'aimbot-esp-product-features',
+    topic: 'esp',
+    icon: 'faqWhatIsEsp',
+    q: 'Are Overwatch 2 aimbot and ESP available as product features?',
+    a: 'Explore our product listings to see the available targeting and player-information features. Each product page provides details about its listed capabilities.',
+    aHtml: `Explore our <a href="${eliteUrl}">product listings</a> to see the available targeting and player-information features. Each product page provides details about its listed capabilities, including aim and visual menu screenshots in the gallery.`,
+  },
+  {
+    id: 'which-overwatch-2-hacks',
+    topic: 'products',
+    icon: 'faqWhoElite',
+    q: 'Which Overwatch 2 hacks should I choose?',
+    a: 'The right choice depends on the features and configuration options you are looking for. Compare the available products and review their individual descriptions before making your selection.',
+    aHtml: `The right choice depends on the features and configuration options you are looking for. <a href="${productsUrl}">Compare the available products</a> and review their individual descriptions before making your selection.`,
+  },
+  {
+    id: 'windows-pc-compatibility',
     topic: 'setup',
-    icon: 'settings',
-    q: 'Where are the profile and menu controls?',
-    a: 'Open the Misc tab for Save / Load Config, the menu key and hotkey options.',
+    icon: 'compatWindows',
+    q: 'Are the Overwatch 2 products compatible with Windows PC?',
+    a: 'Review the compatibility information listed on each individual product page to identify the supported operating systems and requirements.',
+    aHtml: `Review the compatibility information listed on each <a href="${productsUrl}">individual product page</a> to identify the supported operating systems and requirements for Windows PC shoppers.`,
   },
   {
-    "id": "products",
-    "topic": "products",
-    "icon": "navFaq",
-    "q": "Which listing includes the Overwatch 2 software?",
-    "a": "The PC software card opens the product gallery. Hardware ID, UGC and cosmetic utilities have separate listings."
+    id: 'choose-between-ow2-products',
+    topic: 'products',
+    icon: 'faqEspVsScripts',
+    q: 'How do I choose between different OW2 cheat products?',
+    a: 'Start by comparing the features, configuration options, and specifications of the available products. Select the product that most closely matches your requirements.',
+    aHtml: `Start by comparing the features, configuration options, and specifications of the <a href="${productsUrl}">available products</a>. Select the product that most closely matches your requirements.`,
   },
   {
-    "id": "esp",
-    "topic": "esp",
-    "icon": "navFaq",
-    "q": "Where can I preview the ESP menu?",
-    "a": "Choose the visuals screenshot in the PC software gallery to inspect the menu."
+    id: 'explore-product-collection',
+    topic: 'products',
+    icon: 'navFaq',
+    q: 'Where can I explore the complete Overwatch 2 product collection?',
+    a: 'Visit the Products section of our website to browse the available Overwatch 2 products and access their individual descriptions.',
+    aHtml: `Visit the <a href="${productsUrl}">Products section</a> of our website to browse the available Overwatch 2 products and access their individual descriptions.`,
   },
-  {
-    "id": "setup",
-    "topic": "setup",
-    "icon": "navFaq",
-    "q": "How do I contact product support?",
-    "a": "Use the Discord card on the support page and include the product name with your question."
-  },
-  {
-    "id": "plans",
-    "topic": "plans",
-    "icon": "navFaq",
-    "q": "Where do I choose access?",
-    "a": "Open a product detail page, select an available access option and follow its checkout link."
-  }
 ];
+
+export function faqPlainAnswer(item: SiteFaqItem): string {
+  return item.a;
+}
+
 export const getLandingFaqs = () => siteFaqs;
 export const getAllFaqs = () => siteFaqs;
-export const getProductFaqs = (_slug:string, kind:string) => siteFaqs.filter(f => kind === 'tier' || f.topic !== 'esp');
-export const getBlogFaqs = (tag:string, _slug:string) => siteFaqs.filter(f => tag === 'Visuals' ? f.topic === 'esp' : f.topic === 'products');
+export const getProductFaqs = (_slug: string, kind: string) =>
+  siteFaqs.filter((f) => (kind === 'tier' ? true : f.topic !== 'esp'));
+export const getBlogFaqs = (tag: string, _slug: string) => {
+  const espTags = new Set(['ESP', 'Aimbot', 'Visuals', 'Aim settings']);
+  if (espTags.has(tag)) {
+    return siteFaqs.filter((f) => f.topic === 'esp' || f.id === 'choosing-cheat-features');
+  }
+  return siteFaqs.filter((f) => f.topic === 'products' || f.topic === 'setup').slice(0, 4);
+};
 export const compareRows = [];
 export const SITE_FAQ_SECTION_COPY = {
-  eyebrow: 'All topics',
-  title: 'Browse by category',
-  subtitle: 'Browse answers about product selection, visual previews and checkout.',
+  eyebrow: 'FAQ',
+  title: 'Overwatch 2 hacks — product questions',
+  subtitle:
+    'Compare overwatch 2 hacks, PC products, aimbot and ESP listings, and the full catalog before you select access.',
 } as const;
 
-export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = [
-  'all',
-  'plans',
-  'esp',
-  'products',
-  'setup',
-];
+export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = ['all', 'products', 'esp', 'setup'];
 
 /** Section copy when FAQ list is scoped to the current page (not /faq/). */
 export const CONTEXTUAL_FAQ_SECTION_COPY = {
   eyebrow: 'FAQ',
-  title: 'Questions about this page',
-  subtitle: 'Answers tied to what you are reading—visit the FAQ page for every topic.',
+  title: 'Questions about Overwatch 2 products',
+  subtitle: 'Answers tied to this page—open the FAQ page for every overwatch 2 hacks topic.',
 } as const;
 
 export function faqFilterTopicsForItems(items: SiteFaqItem[]): FaqTopic[] {
@@ -97,4 +131,3 @@ export function faqFilterTopicsForItems(items: SiteFaqItem[]): FaqTopic[] {
   }
   return topics;
 }
-

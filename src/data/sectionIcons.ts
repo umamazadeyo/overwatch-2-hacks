@@ -39,6 +39,13 @@ export const blogTagIcons: Record<string, IconName> = {
   Features: 'layers',
   Updates: 'refresh',
   Troubleshooting: 'alert',
+  'Product comparison': 'layers',
+  'Buying guide': 'navBlog',
+  Aimbot: 'crosshair',
+  ESP: 'eye',
+  Catalog: 'tag',
+  'Aim settings': 'crosshair',
+  Visuals: 'eye',
 };
 
 export const heroStatusPills: { icon: IconName; label: string }[] = [{"label":"Aimbot","icon":"crosshair"},{"label":"Player ESP","icon":"eye"},{"label":"Miscellaneous settings","icon":"settings"}];

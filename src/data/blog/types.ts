@@ -7,6 +7,8 @@ export type BlogBlock =
   | { type: 'cta'; title: string; text: string; href: string };
 
 export interface BlogPostFull extends BlogPost {
+  /** Browser tab title; defaults to `title` when omitted. */
+  seoTitle?: string;
   featured?: boolean;
   author?: string;
   body: BlogBlock[];

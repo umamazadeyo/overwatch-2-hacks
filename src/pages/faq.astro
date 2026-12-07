@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getAllFaqs } from '../data/faq';
+import { faqPlainAnswer, getAllFaqs } from '../data/faq';
 import { resolvePageSeo } from '../config/seo';
 import { breadcrumbSchema, faqPageSchema, webPageSchema } from '../utils/schema';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
@@ -21,12 +21,18 @@ const faqs = getAllFaqs();
   description={seo.description}
   jsonLd={[
     webPageSchema({
-      name: 'FAQ — Overwatch 2 Cheats & Products',
+      name: 'Overwatch 2 Hacks FAQ — Products & PC Catalog',
       description:
-        'Answers about product selection and access.',
+        'Frequently asked questions about overwatch 2 hacks, PC products, features, and the product catalog.',
       url: '/faq/',
     }),
-    faqPageSchema(faqs.map((f, i) => ({ num: String(i + 1).padStart(2, '0'), q: f.q, a: f.a.replace(/<[^>]+>/g, '') }))),
+    faqPageSchema(
+      faqs.map((f, i) => ({
+        num: String(i + 1).padStart(2, '0'),
+        q: f.q,
+        a: faqPlainAnswer(f),
+      })),
+    ),
     breadcrumbSchema(breadcrumbs),
   ]}
 >
@@ -34,10 +40,11 @@ const faqs = getAllFaqs();
     <div class="mx-auto max-w-6xl px-5">
       <Breadcrumbs items={breadcrumbs} />
       <div class="mt-6">
-        <SectionHeader level="h1"
+        <SectionHeader
+          level="h1"
           eyebrow="Help center"
-          title="FAQ for cheats, products & guides"
-          desc="Explore product details, screenshots and checkout options."
+          title="Overwatch 2 hacks FAQ"
+          desc="Answers about overwatch 2 hacks for PC, product features, aimbot and ESP listings, and choosing from the catalog."
           titleId="faq-page-title"
         />
       </div>

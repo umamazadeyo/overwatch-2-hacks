@@ -183,10 +183,12 @@ export const productPages: ProductPage[] = [
       }
     ],
     "relatedBlogSlugs": [
-      "aimbot-menu",
-      "player-esp-gallery",
-      "pc-product-comparison",
-      "havana-payload-preview"
+      "best-overwatch-2-hacks-comparing-options",
+      "overwatch-2-aimbot-comparing-options",
+      "overwatch-2-esp-exploring-features",
+      "overwatch-2-hacks-complete-product-comparison",
+      "overwatch-2-aimbot-esp-right-combination",
+      "overwatch-2-hacks-features-product-options"
     ]
   },
   {
@@ -262,7 +264,9 @@ export const productPages: ProductPage[] = [
       }
     ],
     "relatedBlogSlugs": [
-      "pc-product-comparison"
+      "overwatch-2-hacks-complete-product-comparison",
+      "overwatch-2-hacks-windows-pc-product-comparison",
+      "where-to-buy-overwatch-2-hacks-for-pc"
     ]
   },
   {
@@ -338,7 +342,8 @@ export const productPages: ProductPage[] = [
       }
     ],
     "relatedBlogSlugs": [
-      "pc-product-comparison"
+      "overwatch-2-cheats-finding-right-product",
+      "ow2-hacks-exploring-product-options"
     ]
   },
   {
@@ -414,7 +419,8 @@ export const productPages: ProductPage[] = [
       }
     ],
     "relatedBlogSlugs": [
-      "pc-product-comparison"
+      "overwatch-2-cheats-choosing-right-features",
+      "overwatch-2-cheat-software-comparing-features"
     ]
   }
 ].map(product => ({ ...product, buyUrl: checkoutForSlug(product.slug) })) as ProductPage[];

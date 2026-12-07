@@ -17,8 +17,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     "description": "Compare the three standalone utilities by purpose and open the corresponding product details."
   },
   "/faq/": {
-    "title": "Overwatch 2 Software FAQ | Products & Access",
-    "description": "Product and checkout questions."
+    "title": "Overwatch 2 Hacks FAQ | PC Products & Features",
+    "description": "Frequently asked questions about overwatch 2 hacks, PC products, features, aimbot and ESP listings, and the product catalog."
   },
   "/forum/": {
     "title": "Overwatch 2 Community | Product Discussions",

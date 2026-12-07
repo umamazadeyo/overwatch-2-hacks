@@ -20,8 +20,8 @@ export const LEGACY_PATH_MAP: Record<string, string> = {
   '/cheats/pro/': PRODUCT_BASE,
   '/cheats/elite': `${PRODUCT_BASE}elite/`,
   '/cheats/elite/': `${PRODUCT_BASE}elite/`,
-  '/cheats/compare': '/blog/pc-product-comparison/',
-  '/cheats/compare/': '/blog/pc-product-comparison/',
+  '/cheats/compare': '/blog/overwatch-2-hacks-complete-product-comparison/',
+  '/cheats/compare/': '/blog/overwatch-2-hacks-complete-product-comparison/',
   '/contact': '/support/',
   '/contact/': '/support/',
 };

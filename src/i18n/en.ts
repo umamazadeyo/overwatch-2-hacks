@@ -68,371 +68,334 @@ export const en: Translations = {
       }
     ]
   },
-  "features": {
-    "eyebrow": "Features",
-    "title": "Overwatch 2 software features",
-    "subtitle": "Explore the aim controls, hero information and world visuals shown in the PC software.",
-    "items": [
-      {
-        "title": "Aimbot",
-        "subtitle": "Aim controls for PC",
-        "desc": "Set how aiming starts, how far it reaches, and which part of a hero the software targets.",
-        "tags": [
-          "Aim keys",
-          "Smoothness",
-          "Field of view"
-        ],
-        "bullets": [
-          "Primary and secondary aim keys",
-          "Smoothness adjustment",
-          "Field-of-view slider",
-          "Target bone selection",
-          "Crosshair-based priority"
-        ],
-        "bento": "sm:col-span-2 lg:col-span-12 lg:col-start-1 lg:row-start-1"
-      },
-      {
-        "title": "Player ESP",
-        "subtitle": "Hero outlines and labels",
-        "desc": "Choose which visual elements appear around players.",
-        "tags": [
-          "Player ESP",
-          "Boxes",
-          "Skeleton"
-        ],
-        "bullets": [
-          "Corner box style",
-          "Skeleton display",
-          "Hero name labels"
-        ],
-        "bento": "sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-2"
-      },
-      {
-        "title": "Hero status",
-        "subtitle": "Health and ultimate charge",
-        "desc": "The visuals panel groups hero information alongside outline controls.",
-        "tags": [
-          "Health",
-          "Ult charge",
-          "Distance"
-        ],
-        "bullets": [
-          "Health bar placement",
-          "Ultimate charge indicator",
-          "Distance readout"
-        ],
-        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-3"
-      },
-      {
-        "title": "Aim priority",
-        "subtitle": "Target selection",
-        "desc": "The aim panel separates target choice from activation keys.",
-        "tags": [
-          "Target bone",
-          "Priority"
-        ],
-        "bullets": [
-          "Bone selection",
-          "Crosshair priority",
-          "Visible check"
-        ],
-        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-3"
-      },
-      {
-        "title": "World visuals",
-        "subtitle": "Objects and off-screen markers",
-        "desc": "World settings give health packs and ability objects their own controls.",
-        "tags": [
-          "Health packs",
-          "Abilities",
-          "Arrows"
-        ],
-        "bullets": [
-          "Health pack markers",
-          "Ability ESP for shields and walls",
-          "Mine markers in the ability layer",
-          "Off-screen arrows"
-        ],
-        "bento": "sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:col-start-1 lg:row-start-4"
-      },
-      {
-        "title": "Field of view",
-        "subtitle": "Aim area and preview",
-        "desc": "Adjust the aim area independently of smoothness.",
-        "tags": [
-          "Aim area",
-          "FOV preview"
-        ],
-        "bullets": [
-          "FOV angle slider",
-          "Draw FOV toggle",
-          "Smoothness slider"
-        ],
-        "bento": "sm:col-span-2 lg:col-span-4 lg:row-span-2 lg:col-start-9 lg:row-start-4"
-      },
-      {
-        "title": "Aim activation",
-        "subtitle": "Two key bindings",
-        "desc": "The screenshot shows separate bindings for primary and secondary activation.",
-        "tags": [
-          "Mouse",
-          "Keyboard"
-        ],
-        "bullets": [
-          "Primary aim key shown on RMB",
-          "Secondary key shown on Alt",
-          "Aimbot activation toggle"
-        ],
-        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-6"
-      },
-      {
-        "title": "Configuration",
-        "subtitle": "Save and reload settings",
-        "desc": "Manage the menu and saved settings from the miscellaneous tab.",
-        "tags": [
-          "Profiles",
-          "Menu key"
-        ],
-        "bullets": [
-          "Save / Load Config control",
-          "Menu key selection",
-          "Hotkeys toggle"
-        ],
-        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-6"
-      },
-      {
-        "title": "Prediction",
-        "subtitle": "Aim behavior",
-        "desc": "Prediction and visibility have separate switches in the aim panel.",
-        "tags": [
-          "Prediction",
-          "Visibility"
-        ],
-        "bullets": [
-          "Prediction toggle",
-          "Visibility check",
-          "Draw FOV option"
-        ],
-        "bento": "sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-2"
-      }
-    ]
+      "features": {
+      "eyebrow": "Features",
+      "title": "Overwatch 2 software features",
+      "subtitle": "Explore the aim controls, hero information and world visuals shown in the PC software.",
+      "items": [
+          {
+              "title": "Aimbot",
+              "subtitle": "Smoothing, FOV and aim keys",
+              "desc": "Review adjustable aim smoothness, field of view and dual aim keys in the aim settings screenshot on the Elite PC software listing.",
+              "tags": [
+                  "Aim keys",
+                  "Smoothing",
+                  "FOV"
+              ],
+              "bullets": [
+                  "Primary and secondary aim keys",
+                  "Bone selection and target priority in the menu capture"
+              ],
+              "bento": "sm:col-span-2 lg:col-span-6 lg:row-span-2 lg:col-start-1 lg:row-start-1"
+          },
+          {
+              "title": "Player ESP",
+              "subtitle": "Boxes, skeletons and hero names",
+              "desc": "Inspect player boxes, skeleton overlays, hero names, health, distance and ultimate charge on the visuals tab capture.",
+              "tags": [
+                  "ESP",
+                  "Hero names",
+                  "Health"
+              ],
+              "bullets": [
+                  "Player boxes and skeletons",
+                  "Ultimate charge readout"
+              ],
+              "bento": "lg:col-span-3 lg:col-start-7 lg:row-start-1"
+          },
+          {
+              "title": "Configuration",
+              "subtitle": "Save and load profiles",
+              "desc": "Use the miscellaneous menu screenshot to review configuration save, load and menu hotkeys.",
+              "tags": [
+                  "Profiles",
+                  "Menu keys"
+              ],
+              "bento": "lg:col-span-3 lg:col-start-10 lg:row-start-1"
+          },
+          {
+              "title": "Hero status",
+              "subtitle": "Fight information on screen",
+              "desc": "Compare health, distance and ultimate charge fields against the visuals panel layout before checkout.",
+              "tags": [
+                  "Health",
+                  "Distance"
+              ],
+              "bento": "lg:col-span-4 lg:col-start-7 lg:row-start-2"
+          },
+          {
+              "title": "World visuals",
+              "subtitle": "Gameplay gallery context",
+              "desc": "Study Havana, training bay and courtyard stills alongside menu screenshots for lighting context.",
+              "tags": [
+                  "Gallery",
+                  "Maps"
+              ],
+              "bento": "lg:col-span-3 lg:col-start-11 lg:row-start-2"
+          },
+          {
+              "title": "Field of view",
+              "subtitle": "Aim panel tuning",
+              "desc": "Match FOV controls in the aim screenshot with smoothing sliders when you compare duel setups.",
+              "tags": [
+                  "FOV",
+                  "Aim panel"
+              ],
+              "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-3"
+          }
+      ]
   },
   "whyUs": {
-    "eyebrow": "Why us",
-    "title": "What’s inside the software?",
-    "subtitle": "Compare the controls in the PC software with the standalone utility listings.",
-    "usLabel": "OW2 software",
-    "otherLabel": "Utilities",
-    "rows": [
-      {
-        "title": "Aimbot",
-        "desc": "Set how aiming starts, how far it reaches, and which part of a hero the software targets."
-      },
-      {
-        "title": "Player ESP",
-        "desc": "Choose which visual elements appear around players."
-      },
-      {
-        "title": "Hero status",
-        "desc": "The visuals panel groups hero information alongside outline controls."
-      },
-      {
-        "title": "Aim priority",
-        "desc": "The aim panel separates target choice from activation keys."
-      },
-      {
-        "title": "World visuals",
-        "desc": "World settings give health packs and ability objects their own controls."
-      },
-      {
-        "title": "Field of view",
-        "desc": "Adjust the aim area independently of smoothness."
-      }
-    ],
-    "metrics": [
-      {
-        "value": "PC",
-        "title": "Platform",
-        "desc": "Windows PC software listings."
-      },
-      {
-        "value": "OW2",
-        "title": "Game",
-        "desc": "Overwatch 2 product previews."
-      },
-      {
-        "value": "FAQ",
-        "title": "Questions",
-        "desc": "Answers about software and checkout."
-      }
-    ]
+      "eyebrow": "Why shoppers compare here",
+      "title": "Catalog clarity before checkout",
+      "subtitle": "Gallery-backed listings, separated utility checkout and product guides on one domain.",
+      "usLabel": "This catalog",
+      "otherLabel": "Typical listings",
+      "rows": [
+          {
+              "title": "Menu screenshots on Elite",
+              "desc": "Aim, visuals and miscellaneous captures ship on the gameplay software product page."
+          },
+          {
+              "title": "Utilities with separate checkout",
+              "desc": "Hardware ID, account support and cosmetic utilities keep their own product routes."
+          },
+          {
+              "title": "Product comparison guides",
+              "desc": "Fifteen commercial articles compare every listing without mixing product names."
+          },
+          {
+              "title": "Discord listed on support",
+              "desc": "Support copy points to Discord with the product name included in tickets."
+          }
+      ],
+      "metrics": [
+          {
+              "value": "1",
+              "title": "Gameplay software card",
+              "desc": "Elite PC software with aim and ESP galleries"
+          },
+          {
+              "value": "3",
+              "title": "Utility listings",
+              "desc": "HWID, UGC and Skin Changer detail pages"
+          },
+          {
+              "value": "15",
+              "title": "Buyer guides",
+              "desc": "Published comparison articles on the blog"
+          }
+      ]
   },
   "setup": {
-    "eyebrow": "Setup guide",
-    "titleLead": "Choose your PC product in",
-    "titleHighlight": "three steps",
-    "intro": "Review the screenshots and product details before continuing to checkout.",
-    "ctaPrimary": "View products",
-    "ctaSecondary": "Setup FAQ",
-    "ctaPrimaryHref": "/products/overwatch-2-cheats/",
-    "ctaSecondaryHref": "/faq/",
-    "steps": [
-      {
-        "step": "Step 1",
-        "title": "Browse the catalog",
-        "desc": "Compare the gameplay software with the standalone utilities."
-      },
-      {
-        "step": "Step 2",
-        "title": "Review the listing",
-        "desc": "Open View details for the gallery and product description."
-      },
-      {
-        "step": "Step 3",
-        "title": "Choose access",
-        "desc": "Select an access option and continue to the seller."
-      }
-    ]
+      "eyebrow": "Setup path",
+      "titleLead": "From gallery review to",
+      "titleHighlight": "checkout",
+      "intro": "Review screenshots, confirm the product name, then open checkout from the same detail page.",
+      "ctaPrimary": "View products",
+      "ctaSecondary": "Read FAQ",
+      "ctaPrimaryHref": "/products/overwatch-2-cheats/",
+      "ctaSecondaryHref": "/faq/",
+      "steps": [
+          {
+              "step": "01",
+              "title": "Open the gallery",
+              "desc": "Browse aim, visuals and miscellaneous captures on Elite."
+          },
+          {
+              "step": "02",
+              "title": "Pick a listing",
+              "desc": "Choose Elite for combat software or a utility card for standalone tools."
+          },
+          {
+              "step": "03",
+              "title": "Continue to checkout",
+              "desc": "Use Buy now on the product page you verified."
+          }
+      ]
   },
   "compatibility": {
-    "eyebrow": "Platform support",
-    "title": "Overwatch 2 for PC",
-    "subtitle": "Product and support resources",
-    "items": [
-      "PC software",
-      "Product gallery",
-      "Access options",
-      "Discord support"
-    ]
+      "eyebrow": "Platform",
+      "title": "Built for Windows PC",
+      "subtitle": "Listings show PC badges and link to seller requirements for full compatibility notes.",
+      "items": [
+          "Windows PC",
+          "Overwatch 2",
+          "Software catalog",
+          "External checkout"
+      ]
   },
   "cheats": {
-    "eyebrow": "Software",
-    "title": "Overwatch 2 PC Software",
-    "subtitle": "Compare the Overwatch 2 aimbot, ESP and miscellaneous menu screenshots in one gallery.",
-    "viewAll": "View Elite details",
-    "explore": "Explore",
-    "items": [
-      {
-        "badge": "PC",
-        "tier": "Gameplay software",
-        "name": "Elite",
-        "title": "Overwatch 2 PC Software",
-        "desc": "Compare the Overwatch 2 aimbot, ESP and miscellaneous menu screenshots in one gallery.",
-        "features": [
-          "Aim settings",
-          "Visual settings",
-          "Miscellaneous settings"
-        ],
-        "more": 0,
-        "href": "/products/overwatch-2-cheats/elite/",
-        "variant": "limited"
-      }
-    ]
+      "eyebrow": "Software",
+      "title": "Overwatch 2 PC software",
+      "subtitle": "Compare the Elite gameplay listing.",
+      "viewAll": "View catalog",
+      "explore": "View details",
+      "items": []
   },
   "products": {
-    "eyebrow": "Products",
-    "title": "Overwatch 2 cheat software and PC utilities",
-    "subtitle": "Browse the software catalog and select a product to see its features and screenshots.",
-    "viewAll": "View all products",
-    "get": "Get",
-    "explore": "Explore",
-    "items": [
-      {
-        "title": "HWID Spoofer",
-        "subtitle": "Hardware ID utility",
-        "desc": "Review the standalone hardware ID utility and its dedicated checkout.",
-        "category": "Hardware ID utility",
-        "badge": "Utility",
-        "features": [
-          "Hardware ID utility",
-          "Standalone listing"
-        ],
-        "href": "/products/overwatch-2-cheats/hwid-spoofer/",
-        "more": 0
-      },
-      {
-        "title": "UGC",
-        "subtitle": "Account support utility",
-        "desc": "Browse the UGC account support listing and its access option.",
-        "category": "Account support utility",
-        "badge": "Utility",
-        "features": [
-          "Account support utility",
-          "Standalone listing"
-        ],
-        "href": "/products/overwatch-2-cheats/ugc/",
-        "more": 0
-      },
-      {
-        "title": "Skin Changer",
-        "subtitle": "Cosmetic utility",
-        "desc": "Explore the separate cosmetic utility and open its product listing.",
-        "category": "Cosmetic utility",
-        "badge": "Utility",
-        "features": [
-          "Cosmetic utility",
-          "Standalone listing"
-        ],
-        "href": "/products/overwatch-2-cheats/unlock-all/",
-        "more": 0
-      }
-    ]
+      "eyebrow": "Catalog",
+      "title": "Overwatch 2 products and utilities",
+      "subtitle": "Gameplay software and standalone utilities with separate checkout pages.",
+      "viewAll": "View all products",
+      "get": "Buy now",
+      "explore": "View details",
+      "items": []
   },
   "blog": {
-    "eyebrow": "Blog",
-    "title": "Overwatch 2 product guides",
-    "subtitle": "Review PC software screenshots and compare catalog options.",
-    "latestTitle": "Overwatch 2 software guides",
-    "latestSubtitle": "Browse aim settings, visual previews and catalog comparisons.",
-    "filterAll": "All articles",
-    "sortLabel": "Sort by",
-    "sortNewest": "Newest first",
-    "sortOldest": "Oldest first",
-    "sortShortRead": "Shortest read",
-    "sortLongRead": "Longest read",
-    "emptyFilter": "No articles match this filter.",
-    "viewAll": "View all articles",
-    "read": "Read",
-    "items": [
-      {
-        "slug": "aimbot-menu",
-        "title": "Overwatch 2 aimbot menu preview",
-        "tag": "Aim settings",
-        "image": "/images/blog/zadeyo-overwatch2-2-aimbot.webp",
-        "desc": "The product gallery includes a dedicated aim panel.",
-        "date": "Dec 7, 2026",
-        "readTime": "3 min read"
-      },
-      {
-        "slug": "player-esp-gallery",
-        "title": "Overwatch 2 ESP gallery",
-        "tag": "Visuals",
-        "image": "/images/blog/zadeyo-overwatch2-1-visuals.webp",
-        "desc": "Start with the visuals tab when comparing the PC software.",
-        "date": "Dec 7, 2026",
-        "readTime": "3 min read"
-      },
-      {
-        "slug": "pc-product-comparison",
-        "title": "Choosing an OW2 PC product",
-        "tag": "Catalog",
-        "image": "/images/blog/overwatch3.webp",
-        "desc": "The software listing groups aim and visual previews together.",
-        "date": "Dec 7, 2026",
-        "readTime": "3 min read"
-      },
-      {
-        "slug": "havana-payload-preview",
-        "title": "Havana payload screenshot review",
-        "tag": "Visuals",
-        "image": "/images/blog/havana-night-payload-showdown.webp",
-        "desc": "The Havana image presents a nighttime payload scene.",
-        "date": "Dec 7, 2026",
-        "readTime": "3 min read"
-      }
-    ]
+      "eyebrow": "Blog",
+      "title": "Overwatch 2 product guides",
+      "subtitle": "Compare PC software, utilities and checkout paths before you buy.",
+      "latestTitle": "Overwatch 2 software guides",
+      "latestSubtitle": "Commercial comparisons for aimbot, ESP and catalog shopping.",
+      "filterAll": "All articles",
+      "sortLabel": "Sort by",
+      "sortNewest": "Newest first",
+      "sortOldest": "Oldest first",
+      "sortShortRead": "Shortest read",
+      "sortLongRead": "Longest read",
+      "emptyFilter": "No articles match this filter.",
+      "viewAll": "View all articles",
+      "read": "Read",
+      "items": [
+          {
+              "slug": "best-overwatch-2-hacks-comparing-options",
+              "title": "Best Overwatch 2 Hacks: Comparing Available Options",
+              "tag": "Product comparison",
+              "image": "/images/blog/overwatch2.webp",
+              "desc": "Compare Overwatch 2 hacks on this site: Elite PC software with aim and ESP menus plus standalone utilities before you open checkout.",
+              "date": "Dec 7, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "where-to-buy-overwatch-2-hacks-for-pc",
+              "title": "Where to Buy Overwatch 2 Hacks for PC",
+              "tag": "Buying guide",
+              "image": "/images/blog/overwatch3.webp",
+              "desc": "Locate official Overwatch 2 hacks product pages on overwatch2hacks.com and open checkout from the listing that matches your PC software or utility choice.",
+              "date": "Dec 6, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-cheats-choosing-right-features",
+              "title": "Overwatch 2 Cheats: Choosing the Right Features",
+              "tag": "Features",
+              "image": "/images/blog/zadeyo-overwatch2-3-misc.webp",
+              "desc": "Match Overwatch 2 cheat features to your goals using the Elite aim, ESP and misc menus plus standalone utility listings on this catalog.",
+              "date": "Dec 5, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-aimbot-comparing-options",
+              "title": "Overwatch 2 Aimbot: Comparing Available Options",
+              "tag": "Aimbot",
+              "image": "/images/blog/zadeyo-overwatch2-2-aimbot.webp",
+              "desc": "Compare Overwatch 2 aimbot controls using the Elite aim settings screenshot: smoothness, FOV, aim keys and target options shown in the product gallery.",
+              "date": "Dec 4, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-esp-exploring-features",
+              "title": "Overwatch 2 ESP: Exploring Available Features",
+              "tag": "ESP",
+              "image": "/images/blog/zadeyo-overwatch2-1-visuals.webp",
+              "desc": "Explore Overwatch 2 ESP features on the Elite visuals menu: player boxes, skeletons, hero names, health, distance and ultimate charge.",
+              "date": "Dec 3, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-wallhack-product-features",
+              "title": "Overwatch 2 Wallhack: Product Features and Options",
+              "tag": "ESP",
+              "image": "/images/blog/havana-night-payload-showdown.webp",
+              "desc": "Review Overwatch 2 wallhack-style visibility through Elite ESP boxes and skeletons, with screenshots tied to the visuals menu on the PC software listing.",
+              "date": "Dec 2, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "best-overwatch-2-cheats-competitive-players",
+              "title": "Best Overwatch 2 Cheats for Competitive Players",
+              "tag": "Product comparison",
+              "image": "/images/blog/crisp-gold-sight-sci-fi-courtyard-1.webp",
+              "desc": "Competitive players comparing Overwatch 2 cheats should prioritize Elite aim smoothing, dual aim keys and ESP fight data shown in the PC software gallery.",
+              "date": "Dec 1, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-hacks-windows-pc-product-comparison",
+              "title": "Overwatch 2 Hacks for Windows PC: Product Comparison",
+              "tag": "Product comparison",
+              "image": "/images/blog/icy-hangar-training-bay-hud.webp",
+              "desc": "Side-by-side comparison of Overwatch 2 hacks for Windows PC: Elite gameplay software versus standalone utilities with dedicated checkout pages.",
+              "date": "Nov 30, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-aimbot-esp-right-combination",
+              "title": "Overwatch 2 Aimbot and ESP: Choosing the Right Combination",
+              "tag": "Aimbot",
+              "image": "/images/blog/overwatch4.webp",
+              "desc": "Choose how Overwatch 2 aimbot and ESP work together on Elite: compare aim keys and smoothing with ESP boxes, hero names and ultimate charge on one listing.",
+              "date": "Nov 29, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-cheat-software-comparing-features",
+              "title": "Overwatch 2 Cheat Software: Comparing Product Features",
+              "tag": "Features",
+              "image": "/images/blog/overwatch1.webp",
+              "desc": "Compare Overwatch 2 cheat software features across Elite gameplay menus and utility listings with checkout separated per product.",
+              "date": "Nov 28, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "ow2-hacks-exploring-product-options",
+              "title": "OW2 Hacks: Exploring Available Product Options",
+              "tag": "Catalog",
+              "image": "/images/blog/overwatch3.webp",
+              "desc": "Explore OW2 hacks product options: Elite PC gameplay software, utilities hub entries and gallery screenshots that prove each feature set.",
+              "date": "Nov 27, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "ow2-cheats-pc-comparing-tools",
+              "title": "OW2 Cheats for PC: Comparing Available Tools",
+              "tag": "Catalog",
+              "image": "/images/blog/overwatch2.webp",
+              "desc": "Compare OW2 cheats for PC across Elite combat tools and single-purpose utilities with separate listings and gallery proof.",
+              "date": "Nov 26, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-hacks-complete-product-comparison",
+              "title": "Overwatch 2 Hacks: A Complete Product Comparison",
+              "tag": "Product comparison",
+              "image": "/images/blog/zadeyo-overwatch2-1-visuals.webp",
+              "desc": "Complete comparison of every Overwatch 2 hacks product on this site: Elite gameplay software and all utilities with features and gallery notes.",
+              "date": "Nov 25, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-cheats-finding-right-product",
+              "title": "Overwatch 2 Cheats: Finding the Right Product for Your Needs",
+              "tag": "Buying guide",
+              "image": "/images/blog/zadeyo-overwatch2-2-aimbot.webp",
+              "desc": "Find the right Overwatch 2 cheats product by matching purchase intent to Elite gameplay software or a specific utility listing.",
+              "date": "Nov 24, 2026",
+              "readTime": "7 min read"
+          },
+          {
+              "slug": "overwatch-2-hacks-features-product-options",
+              "title": "Overwatch 2 Hacks: Exploring Features and Product Options",
+              "tag": "Features",
+              "image": "/images/blog/zadeyo-overwatch2-3-misc.webp",
+              "desc": "Explore Overwatch 2 hacks features and product options with Elite menu breakdowns and utility cards from the official catalog.",
+              "date": "Nov 23, 2026",
+              "readTime": "7 min read"
+          }
+      ]
   },
-  "toolkit": {
+"toolkit": {
     "eyebrow": "Software",
     "title": "Overwatch 2 product previews",
     "subtitle": "Explore the software gallery.",
@@ -579,28 +542,48 @@ export const en: Translations = {
   },
   "faq": {
     "eyebrow": "FAQ",
-    "title": "Straight answers before checkout.",
-    "subtitle": "Product and checkout questions.",
+    "title": "Overwatch 2 hacks — product questions",
+    "subtitle": "Compare overwatch 2 hacks, PC products, and catalog options.",
     "items": [
       {
         "num": "1",
-        "q": "Which listing includes the Overwatch 2 software?",
-        "a": "The PC software card opens the product gallery. Hardware ID, UGC and cosmetic utilities have separate listings."
+        "q": "What are the available Overwatch 2 hacks?",
+        "a": "Overwatch 2 hacks are available in different configurations, with features designed around different gameplay preferences. Explore the available products on our website to compare their features and select the option that matches your requirements."
       },
       {
         "num": "2",
-        "q": "Where can I preview the ESP menu?",
-        "a": "Choose the visuals screenshot in the PC software gallery to inspect the menu."
+        "q": "Where can I find Overwatch 2 hacks for PC?",
+        "a": "You can explore the available Overwatch 2 products directly through our website. Visit the product section to review the available options and their respective features."
       },
       {
         "num": "3",
-        "q": "How do I contact product support?",
-        "a": "Use the Discord card on the support page and include the product name with your question."
+        "q": "What features should I look for when choosing Overwatch 2 cheats?",
+        "a": "Consider the features included in each product, their configuration options, compatibility, and how they align with your individual preferences. Reviewing the available product descriptions makes it easier to compare your options."
       },
       {
         "num": "4",
-        "q": "Where do I choose access?",
-        "a": "Open a product detail page, select an available access option and follow its checkout link."
+        "q": "Are Overwatch 2 aimbot and ESP available as product features?",
+        "a": "Explore our product listings to see the available targeting and player-information features. Each product page provides details about its listed capabilities."
+      },
+      {
+        "num": "5",
+        "q": "Which Overwatch 2 hacks should I choose?",
+        "a": "The right choice depends on the features and configuration options you are looking for. Compare the available products and review their individual descriptions before making your selection."
+      },
+      {
+        "num": "6",
+        "q": "Are the Overwatch 2 products compatible with Windows PC?",
+        "a": "Review the compatibility information listed on each individual product page to identify the supported operating systems and requirements."
+      },
+      {
+        "num": "7",
+        "q": "How do I choose between different OW2 cheat products?",
+        "a": "Start by comparing the features, configuration options, and specifications of the available products. Select the product that most closely matches your requirements."
+      },
+      {
+        "num": "8",
+        "q": "Where can I explore the complete Overwatch 2 product collection?",
+        "a": "Visit the Products section of our website to browse the available Overwatch 2 products and access their individual descriptions."
       }
     ]
   },

@@ -26,72 +26,72 @@ export interface ForumPost {
 export const forumCategories = [{name:'Product questions',tone:'blue',icon:'navBlog'},{name:'Gallery',tone:'green',icon:'eye'}] as const;
 export const forumPosts: ForumPost[] = [
   {
-    "slug": "discussion-aimbot-menu",
-    "title": "Where is the aim panel shown?",
+    "slug": "discussion-aimbot-comparison",
+    "title": "Which page shows the aim panel?",
     "category": "Gallery",
     "categoryTone": "green",
-    "excerpt": "Compare the menu with the courtyard image. The gold sight provides a reference for how much of the scene is occupied by the weapon.",
+    "excerpt": "Open the Elite gallery aim screenshot to compare smoothing, field of view and dual aim keys before checkout.",
     "author": "Editorial team",
     "age": "Dec 7, 2026",
     "commentsCount": 0,
     "upvotes": 0,
     "body": [
-      "The product gallery includes a dedicated aim panel. Open the screenshot at full size to read the controls together. The gameplay stills show a different view: the sight, reticle and HUD that occupy the screen during a match."
+      "The aim comparison guide routes shoppers to the Elite PC software gallery. Use the aim settings capture alongside courtyard gameplay stills when you evaluate sight picture and menu layout together."
     ],
     "comments": [],
-    "sourceTitle": "Overwatch 2 aimbot menu preview",
-    "sourcePath": "/blog/aimbot-menu/"
+    "sourceTitle": "Overwatch 2 Aimbot: Comparing Available Options",
+    "sourcePath": "/blog/overwatch-2-aimbot-comparing-options/"
   },
   {
-    "slug": "discussion-player-esp-gallery",
-    "title": "Which preview shows the visuals menu?",
+    "slug": "discussion-esp-features",
+    "title": "Where are ESP boxes documented?",
     "category": "Gallery",
     "categoryTone": "green",
-    "excerpt": "Look at the night scene on Havana and then the bright training bay. Their lighting makes them useful reference points when comparing visual examples.",
+    "excerpt": "Player boxes, skeletons and hero names appear on the Elite visuals menu screenshot linked from the ESP feature guide.",
     "author": "Editorial team",
     "age": "Dec 7, 2026",
     "commentsCount": 0,
     "upvotes": 0,
     "body": [
-      "Start with the visuals tab when comparing the PC software. Its screenshot shows the interface, while the scene previews provide context for reading the HUD against different backgrounds."
+      "ESP features for Overwatch 2 on this site are shown on the visuals tab capture in the Elite product gallery, with health, distance and ultimate charge listed on the same product card."
     ],
     "comments": [],
-    "sourceTitle": "Overwatch 2 ESP gallery",
-    "sourcePath": "/blog/player-esp-gallery/"
+    "sourceTitle": "Overwatch 2 ESP: Exploring Available Features",
+    "sourcePath": "/blog/overwatch-2-esp-exploring-features/"
   },
   {
-    "slug": "discussion-pc-product-comparison",
-    "title": "Which catalog card opens the PC software?",
+    "slug": "discussion-complete-comparison",
+    "title": "Is there one comparison for every product?",
     "category": "Product questions",
     "categoryTone": "blue",
-    "excerpt": "For the gameplay software, start with its gallery. For a standalone utility, check the product name on the destination page before selecting access.",
+    "excerpt": "The complete product comparison table lists Elite plus every utility with links to each detail page.",
     "author": "Editorial team",
     "age": "Dec 7, 2026",
     "commentsCount": 0,
     "upvotes": 0,
     "body": [
-      "The software listing groups aim and visual previews together. The utilities have their own cards and checkout destinations. Choose View details to read about a single item before opening checkout."
+      "Use the complete hacks comparison article when you want Elite, HWID Spoofer, UGC and Skin Changer in a single matrix before opening checkout."
     ],
     "comments": [],
-    "sourceTitle": "Choosing an OW2 PC product",
-    "sourcePath": "/blog/pc-product-comparison/"
+    "sourceTitle": "Overwatch 2 Hacks: A Complete Product Comparison",
+    "sourcePath": "/blog/overwatch-2-hacks-complete-product-comparison/"
   },
   {
-    "slug": "discussion-havana-payload-preview",
-    "title": "Which map appears in the night screenshot?",
-    "category": "Gallery",
-    "categoryTone": "green",
-    "excerpt": "Compare it with the practice-range image for a second lighting reference. Both are gameplay stills in the catalog rather than screenshots of the settings menu.",
+    "slug": "discussion-buy-pc-hacks",
+    "title": "Which on-site pages handle PC checkout?",
+    "category": "Product questions",
+    "categoryTone": "blue",
+    "excerpt": "Buy from Elite or utility detail pages on overwatch2hacks.com so product names match checkout.",
     "author": "Editorial team",
     "age": "Dec 7, 2026",
     "commentsCount": 0,
     "upvotes": 0,
     "body": [
-      "The Havana image presents a nighttime payload scene. Use it to examine the contrast between illuminated scenery and the darker parts of the street."
+      "The where to buy guide explains that gameplay software checkout lives on Elite while each utility keeps its own Buy now flow from the utilities hub."
     ],
     "comments": [],
-    "sourceTitle": "Havana payload screenshot review",
-    "sourcePath": "/blog/havana-payload-preview/"
+    "sourceTitle": "Where to Buy Overwatch 2 Hacks for PC",
+    "sourcePath": "/blog/where-to-buy-overwatch-2-hacks-for-pc/"
   }
 ];
 export function getForumPost(slug: string) { return forumPosts.find(post => post.slug === slug); }
