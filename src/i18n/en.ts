@@ -70,114 +70,148 @@ export const en: Translations = {
   },
   "features": {
     "eyebrow": "Features",
-    "title": "Inside the Overwatch 2 software gallery",
-    "subtitle": "Compare interface screenshots with scenes from the game.",
+    "title": "Overwatch 2 software features",
+    "subtitle": "Explore the aim controls, hero information and world visuals shown in the PC software.",
     "items": [
       {
         "title": "Aimbot",
-        "subtitle": "Aim settings",
-        "desc": "Examine the aim panel in the Overwatch 2 product gallery.",
+        "subtitle": "Aim controls for PC",
+        "desc": "Set how aiming starts, how far it reaches, and which part of a hero the software targets.",
         "tags": [
-          "Aim settings"
+          "Aim keys",
+          "Smoothness",
+          "Field of view"
         ],
         "bullets": [
-          "Examine the aim panel in the Overwatch 2 product gallery."
+          "Primary and secondary aim keys",
+          "Smoothness adjustment",
+          "Field-of-view slider",
+          "Target bone selection",
+          "Crosshair-based priority"
         ],
         "bento": "sm:col-span-2 lg:col-span-12 lg:col-start-1 lg:row-start-1"
       },
       {
         "title": "Player ESP",
-        "subtitle": "Visual settings",
-        "desc": "Inspect the visuals panel alongside the gameplay previews.",
+        "subtitle": "Hero outlines and labels",
+        "desc": "Choose which visual elements appear around players.",
         "tags": [
-          "Visual settings"
+          "Player ESP",
+          "Boxes",
+          "Skeleton"
         ],
         "bullets": [
-          "Inspect the visuals panel alongside the gameplay previews."
+          "Corner box style",
+          "Skeleton display",
+          "Hero name labels"
         ],
         "bento": "sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-2"
       },
       {
-        "title": "Miscellaneous settings",
-        "subtitle": "Menu overview",
-        "desc": "Find the separate miscellaneous tab in the software gallery.",
+        "title": "Hero status",
+        "subtitle": "Health and ultimate charge",
+        "desc": "The visuals panel groups hero information alongside outline controls.",
         "tags": [
-          "Menu overview"
+          "Health",
+          "Ult charge",
+          "Distance"
         ],
         "bullets": [
-          "Find the separate miscellaneous tab in the software gallery."
+          "Health bar placement",
+          "Ultimate charge indicator",
+          "Distance readout"
         ],
         "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-3"
       },
       {
-        "title": "Training bay",
-        "subtitle": "Practice range",
-        "desc": "Compare the HUD against the pale background of the training bay.",
+        "title": "Aim priority",
+        "subtitle": "Target selection",
+        "desc": "The aim panel separates target choice from activation keys.",
         "tags": [
-          "Practice range"
+          "Target bone",
+          "Priority"
         ],
         "bullets": [
-          "Compare the HUD against the pale background of the training bay."
+          "Bone selection",
+          "Crosshair priority",
+          "Visible check"
         ],
         "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-3"
       },
       {
-        "title": "Havana",
-        "subtitle": "Payload maps",
-        "desc": "See the street lighting in the Havana payload screenshot.",
+        "title": "World visuals",
+        "subtitle": "Objects and off-screen markers",
+        "desc": "World settings give health packs and ability objects their own controls.",
         "tags": [
-          "Payload maps"
+          "Health packs",
+          "Abilities",
+          "Arrows"
         ],
         "bullets": [
-          "See the street lighting in the Havana payload screenshot."
+          "Health pack markers",
+          "Ability ESP for shields and walls",
+          "Mine markers in the ability layer",
+          "Off-screen arrows"
         ],
         "bento": "sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:col-start-1 lg:row-start-4"
       },
       {
-        "title": "Courtyard",
-        "subtitle": "Sight picture",
-        "desc": "Look through the gold sight in the courtyard image.",
+        "title": "Field of view",
+        "subtitle": "Aim area and preview",
+        "desc": "Adjust the aim area independently of smoothness.",
         "tags": [
-          "Sight picture"
+          "Aim area",
+          "FOV preview"
         ],
         "bullets": [
-          "Look through the gold sight in the courtyard image."
+          "FOV angle slider",
+          "Draw FOV toggle",
+          "Smoothness slider"
         ],
         "bento": "sm:col-span-2 lg:col-span-4 lg:row-span-2 lg:col-start-9 lg:row-start-4"
       },
       {
-        "title": "PC gameplay",
-        "subtitle": "Hero perspective",
-        "desc": "Browse the first-person gameplay stills in the gallery.",
+        "title": "Aim activation",
+        "subtitle": "Two key bindings",
+        "desc": "The screenshot shows separate bindings for primary and secondary activation.",
         "tags": [
-          "Hero perspective"
+          "Mouse",
+          "Keyboard"
         ],
         "bullets": [
-          "Browse the first-person gameplay stills in the gallery."
+          "Primary aim key shown on RMB",
+          "Secondary key shown on Alt",
+          "Aimbot activation toggle"
         ],
         "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-6"
       },
       {
-        "title": "Product details",
-        "subtitle": "Access options",
-        "desc": "Open the individual listing before choosing access.",
+        "title": "Configuration",
+        "subtitle": "Save and reload settings",
+        "desc": "Manage the menu and saved settings from the miscellaneous tab.",
         "tags": [
-          "Access options"
+          "Profiles",
+          "Menu key"
         ],
         "bullets": [
-          "Open the individual listing before choosing access."
+          "Save / Load Config control",
+          "Menu key selection",
+          "Hotkeys toggle"
         ],
         "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-6"
       },
       {
-        "title": "Support",
-        "subtitle": "Product questions",
-        "desc": "Contact the team from the support page with the product name.",
+        "title": "Prediction",
+        "subtitle": "Aim behavior",
+        "desc": "Prediction and visibility have separate switches in the aim panel.",
         "tags": [
-          "Product questions"
+          "Prediction",
+          "Visibility"
         ],
         "bullets": [
-          "Contact the team from the support page with the product name."
+          "Prediction toggle",
+          "Visibility check",
+          "Draw FOV option"
         ],
         "bento": "sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-2"
       }
@@ -185,26 +219,34 @@ export const en: Translations = {
   },
   "whyUs": {
     "eyebrow": "Why us",
-    "title": "Choosing software for Overwatch 2",
-    "subtitle": "A closer look at what each listing shows.",
-    "usLabel": "Product catalog",
-    "otherLabel": "At a glance",
+    "title": "What’s inside the software?",
+    "subtitle": "Compare the controls in the PC software with the standalone utility listings.",
+    "usLabel": "OW2 software",
+    "otherLabel": "Utilities",
     "rows": [
       {
         "title": "Aimbot",
-        "desc": "Examine the aim panel in the Overwatch 2 product gallery."
+        "desc": "Set how aiming starts, how far it reaches, and which part of a hero the software targets."
       },
       {
         "title": "Player ESP",
-        "desc": "Inspect the visuals panel alongside the gameplay previews."
+        "desc": "Choose which visual elements appear around players."
       },
       {
-        "title": "Miscellaneous settings",
-        "desc": "Find the separate miscellaneous tab in the software gallery."
+        "title": "Hero status",
+        "desc": "The visuals panel groups hero information alongside outline controls."
       },
       {
-        "title": "Training bay",
-        "desc": "Compare the HUD against the pale background of the training bay."
+        "title": "Aim priority",
+        "desc": "The aim panel separates target choice from activation keys."
+      },
+      {
+        "title": "World visuals",
+        "desc": "World settings give health packs and ability objects their own controls."
+      },
+      {
+        "title": "Field of view",
+        "desc": "Adjust the aim area independently of smoothness."
       }
     ],
     "metrics": [
@@ -435,32 +477,38 @@ export const en: Translations = {
   },
   "workflow": {
     "eyebrow": "How it works",
-    "badge": "PC software",
-    "titleBefore": "Explore the",
-    "titleHighlight": "product gallery",
-    "subtitle": "Review the screenshots and product details before continuing to checkout.",
+    "badge": "4 easy steps",
+    "titleBefore": "From product preview to",
+    "titleHighlight": "saved settings",
+    "subtitle": "Choose the software, review its controls, and keep the settings you want to use again.",
     "ctaLabel": "View products",
     "ctaHref": "/products/overwatch-2-cheats/",
     "ctaSecondary": "Setup FAQ",
     "ctaSecondaryHref": "/faq/",
     "items": [
       {
-        "num": "1",
-        "phase": "Step 1",
-        "title": "Browse the catalog",
-        "desc": "Compare the gameplay software with the standalone utilities."
+        "num": "01",
+        "phase": "Preview",
+        "title": "Preview the software",
+        "desc": "Browse screenshots of the aim, visual and miscellaneous menus."
       },
       {
-        "num": "2",
-        "phase": "Step 2",
-        "title": "Review the listing",
-        "desc": "Open View details for the gallery and product description."
-      },
-      {
-        "num": "3",
-        "phase": "Step 3",
+        "num": "02",
+        "phase": "Checkout",
         "title": "Choose access",
-        "desc": "Select an access option and continue to the seller."
+        "desc": "Open the product listing and select an access option."
+      },
+      {
+        "num": "03",
+        "phase": "Configuration",
+        "title": "Set your controls",
+        "desc": "Choose aim keys, hero labels and the visual layers you want."
+      },
+      {
+        "num": "04",
+        "phase": "Profile",
+        "title": "Save your settings",
+        "desc": "Use Save / Load Config in the miscellaneous tab to return to your configuration."
       }
     ],
     "titleAfter": ""

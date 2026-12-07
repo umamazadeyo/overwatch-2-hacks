@@ -111,9 +111,11 @@ export const productPages: ProductPage[] = [
     "category": "Aim and visual menus",
     "badge": "PC",
     "features": [
-      "Aim menu",
-      "Visuals menu",
-      "Miscellaneous menu"
+      "Adjustable aim smoothness and FOV",
+      "Primary and secondary aim keys",
+      "Player boxes, skeletons and hero names",
+      "Health, distance and ultimate charge",
+      "Save and load configurations"
     ],
     "more": 0,
     "images": [
@@ -197,8 +199,10 @@ export const productPages: ProductPage[] = [
     "category": "Hardware ID utility",
     "badge": "PC",
     "features": [
-      "Hardware ID utility",
-      "Standalone listing"
+      "Hardware ID profile tools",
+      "Identifier checks",
+      "Compatibility checklist",
+      "Dedicated utility checkout"
     ],
     "more": 0,
     "images": [
@@ -271,8 +275,10 @@ export const productPages: ProductPage[] = [
     "category": "Account support utility",
     "badge": "PC",
     "features": [
-      "Account support utility",
-      "Standalone listing"
+      "Account support workflows",
+      "Case documentation",
+      "Progress tracking",
+      "One-time access option"
     ],
     "more": 0,
     "images": [
@@ -345,8 +351,10 @@ export const productPages: ProductPage[] = [
     "category": "Cosmetic utility",
     "badge": "PC",
     "features": [
-      "Cosmetic utility",
-      "Standalone listing"
+      "Hero appearance previews",
+      "Cosmetic selection",
+      "Loadout management",
+      "Standalone cosmetic access"
     ],
     "more": 0,
     "images": [

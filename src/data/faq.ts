@@ -21,6 +21,20 @@ export interface SiteFaqItem {
 
 export const siteFaqs: SiteFaqItem[] = [
   {
+    id: 'aim-controls',
+    topic: 'products',
+    icon: 'crosshair',
+    q: 'Which aim controls are shown in the PC software?',
+    a: 'The Aimbot tab shows two aim keys, smoothness, field of view, bone selection and target priority.',
+  },
+  {
+    id: 'saved-settings',
+    topic: 'setup',
+    icon: 'settings',
+    q: 'Where are the profile and menu controls?',
+    a: 'Open the Misc tab for Save / Load Config, the menu key and hotkey options.',
+  },
+  {
     "id": "products",
     "topic": "products",
     "icon": "navFaq",

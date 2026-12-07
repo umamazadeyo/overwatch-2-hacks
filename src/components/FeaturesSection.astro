@@ -7,9 +7,6 @@ import { Badge } from '@/components/starwind/badge';
 
 const s = t.features;
 
-function isScriptsHero(title: string) {
-  return title === 'Scripts';
-}
 ---
 
 <section id="features" class="border-y border-border bg-muted/20 py-16 md:py-24" aria-labelledby="features-title">
@@ -20,18 +17,18 @@ function isScriptsHero(title: string) {
       class="features-bento mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-12 lg:grid-rows-[repeat(6,auto)] lg:items-stretch lg:gap-4"
     >
       {
-        s.items.map((item) => {
-          const scriptsHero = isScriptsHero(item.title);
+        s.items.map((item, index) => {
+          const featured = index === 0;
           return (
             <article
               class:list={[
                 'group flex h-full min-h-0 flex-col overflow-hidden rounded-2xl border border-border bg-card text-left shadow-sm transition-colors hover:border-primary/35',
                 item.bento ?? 'sm:col-span-2 lg:col-span-4',
-                scriptsHero && 'features-bento-card--scripts',
+                featured && 'features-bento-card--scripts',
               ]}
             >
               {
-                scriptsHero ? (
+                featured ? (
                   <>
                     <header class="card-title-band px-5 py-4 sm:px-6 sm:py-5">
                       <div class="flex items-start gap-3">

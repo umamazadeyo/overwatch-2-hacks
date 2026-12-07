@@ -1,6 +1,16 @@
 import type { IconName } from '../components/icons/types';
 
-export const featureIcons: Record<string, IconName> = {"Aimbot":"crosshair","Player ESP":"eye","Miscellaneous settings":"settings","Training bay":"target","Havana":"mapHack","Courtyard":"target","PC gameplay":"monitor","Product details":"package","Support":"headphones"};
+export const featureIcons: Record<string, IconName> = {
+  Aimbot: 'crosshair',
+  'Player ESP': 'eye',
+  'Hero status': 'users',
+  'Aim priority': 'target',
+  'World visuals': 'mapHack',
+  'Field of view': 'monitor',
+  'Aim activation': 'zap',
+  Configuration: 'settings',
+  Prediction: 'featureAimbot',
+};
 
 export const whyUsIcons: IconName[] = ['whyShield', 'whyUsers', 'whyMonitor', 'whyHeadphones'];
 
@@ -47,6 +57,9 @@ export const cheatTierIcons: Record<string, IconName> = {
 };
 
 export const productCategoryIcons: Record<string, IconName> = {
+  'Hardware ID utility': 'systemUtility',
+  'Account support utility': 'accountRecovery',
+  'Cosmetic utility': 'cosmetic',
   'Core product': 'coreProduct',
   'External suite': 'externalSuite',
   'DMA hardware': 'dmaHardware',
