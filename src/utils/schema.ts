@@ -24,11 +24,11 @@ export function websiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'DotaCheats',
+    name: 'Overwatch 2 Hacks',
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'Dota 2 cheats with scripts, map hack, zoom hack, Skin Changer and ranked-safe tiers for PC.',
+      'Overwatch 2 PC software catalog, product galleries and buyer guides.',
   };
 }
 
@@ -38,7 +38,7 @@ export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'DotaCheats',
+    name: 'Overwatch 2 Hacks',
     url: `${SITE_ORIGIN}/`,
     logo: `${SITE_ORIGIN}/images/blog/owfavicon.png`,
     email: SUPPORT_EMAIL,
@@ -66,7 +66,7 @@ export function collectionPageSchema(input: { name: string; description: string;
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'DotaCheats',
+      name: 'Overwatch 2 Hacks',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -82,7 +82,7 @@ export function webPageSchema(input: { name: string; description: string; url: s
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'DotaCheats',
+      name: 'Overwatch 2 Hacks',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -131,7 +131,7 @@ export function discussionForumPostingSchema(input: {
     url: canonicalUrl(input.url),
     author: { '@type': 'Person', name: input.author },
     commentCount: input.comments,
-    isPartOf: { '@type': 'CollectionPage', name: 'DotaCheats Community Forum', url: canonicalUrl('/forum/') },
+    isPartOf: { '@type': 'CollectionPage', name: 'Overwatch 2 Hacks Community Forum', url: canonicalUrl('/forum/') },
   };
 }
 
@@ -156,18 +156,12 @@ export function productSchema(input: {
     sku: input.sku ?? input.url.replace(/\//g, '-'),
     brand: {
       '@type': 'Brand',
-      name: 'DotaCheats',
+      name: 'Overwatch 2 Hacks',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
     offers: {
       '@type': 'Offer',
       url: offerUrl(input.offerUrl),
-      priceCurrency: 'USD',
-      availability: 'https://schema.org/InStock',
-      seller: {
-        '@type': 'Organization',
-        name: 'DotaCheats',
-      },
     },
   };
 }
@@ -209,11 +203,11 @@ export function articleSchema(input: {
     inLanguage: 'en-US',
     author: {
       '@type': 'Organization',
-      name: 'DotaCheats',
+      name: 'Overwatch 2 Hacks',
     },
     publisher: {
       '@type': 'Organization',
-      name: 'DotaCheats',
+      name: 'Overwatch 2 Hacks',
       logo: {
         '@type': 'ImageObject',
         url: `${SITE_ORIGIN}/images/blog/owfavicon.png`,

@@ -1,16 +1,6 @@
 import type { IconName } from '../components/icons/types';
 
-export const featureIcons: Record<string, IconName> = {
-  Scripts: 'stepCrosshair',
-  'Map Hack / ESP': 'featureEsp',
-  'Minimap & Runes': 'featureRadar',
-  'Auto Combo': 'featureAimbot',
-  'Utility Suite': 'featureUtilitySuite',
-  'Auto Farm Bot': 'compareAutoFarm',
-  'Stream Proof': 'streamProof',
-  'Zoom Hack': 'compareZoomHack',
-  'Cloud Config & Updates': 'compareCloudBackup',
-};
+export const featureIcons: Record<string, IconName> = {"Aimbot":"crosshair","Player ESP":"eye","Miscellaneous settings":"settings","Training bay":"target","Havana":"mapHack","Courtyard":"target","PC gameplay":"monitor","Product details":"package","Support":"headphones"};
 
 export const whyUsIcons: IconName[] = ['whyShield', 'whyUsers', 'whyMonitor', 'whyHeadphones'];
 
@@ -19,7 +9,6 @@ export const setupStepIcons: IconName[] = ['acqPackage', 'acqSettings', 'acqChec
 export const toolkitIcons: Record<string, IconName> = {
   Combat: 'toolkitCombat',
   Vision: 'toolkitVision',
-  Radar: 'toolkitRadar',
   Weapons: 'toolkitWeapons',
   Movement: 'toolkitMovement',
   Profiles: 'toolkitProfiles',
@@ -42,26 +31,7 @@ export const blogTagIcons: Record<string, IconName> = {
   Troubleshooting: 'alert',
 };
 
-export const heroStatusPills: { icon: IconName; label: string }[] = [
-  { icon: 'espActive', label: 'ESP Active' },
-  { icon: 'radarOnline', label: 'Radar Online' },
-  { icon: 'seasonBuild', label: 'Season Build' },
-  { icon: 'undetected', label: 'Undetected' },
-  { icon: 'softAim', label: 'Soft Aim Ready' },
-  { icon: 'noRecoil', label: 'No Recoil' },
-  { icon: 'streamProof', label: 'Stream Proof' },
-  { icon: 'lootEsp', label: 'Loot ESP' },
-  { icon: 'skeletonEsp', label: 'Skeleton ESP' },
-  { icon: 'uavRadar', label: 'UAV Radar' },
-  { icon: 'mapHack', label: 'Map Hack' },
-  { icon: 'support247', label: '24/7 Support' },
-  { icon: 'instantDelivery', label: 'Instant Delivery' },
-  { icon: 'rankedSafe', label: 'Ranked Safe' },
-  { icon: 'triggerBot', label: 'Trigger Bot' },
-  { icon: 'boneSelect', label: 'Bone Select' },
-  { icon: 'liveStatus', label: 'Live Status' },
-  { icon: 'autoUpdates', label: 'Auto Updates' },
-];
+export const heroStatusPills: { icon: IconName; label: string }[] = [{"label":"Aimbot","icon":"crosshair"},{"label":"Player ESP","icon":"eye"},{"label":"Miscellaneous settings","icon":"settings"}];
 
 export const heroStatIcons: IconName[] = [
   'heroStatStream',

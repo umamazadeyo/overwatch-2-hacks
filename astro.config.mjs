@@ -4,14 +4,14 @@ import sitemap from '@astrojs/sitemap';
 import { sitemapSerialize } from './src/config/sitemap.ts';
 
 export default defineConfig({
-  site: 'https://dotacheats.com',
+  site: 'https://overwatch2hacks.com',
   trailingSlash: 'always',
   redirects: {
-    '/cheats/': '/products/dota-2-cheats/',
-    '/cheats/lite/': '/products/dota-2-cheats/',
-    '/cheats/pro/': '/products/dota-2-cheats/',
-    '/cheats/elite/': '/products/dota-2-cheats/elite/',
-    '/cheats/compare/': '/blog/dota-2-lite-vs-pro/',
+    '/cheats/': '/products/overwatch-2-cheats/',
+    '/cheats/lite/': '/products/overwatch-2-cheats/',
+    '/cheats/pro/': '/products/overwatch-2-cheats/',
+    '/cheats/elite/': '/products/overwatch-2-cheats/elite/',
+    '/cheats/compare/': '/blog/pc-product-comparison/',
     '/contact/': '/support/',
   },
   compressHTML: true,

@@ -18,18 +18,14 @@ import {
 } from '@/components/starwind/table';
 
 const utilities = productPages.filter((p) => p.kind === 'utility');
-const seo = resolvePageSeo('/products/dota-2-cheats/utilities/');
+const seo = resolvePageSeo('/products/overwatch-2-cheats/utilities/');
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Products', path: productHub.path },
-  { name: 'Compare utilities', path: '/products/dota-2-cheats/utilities/' },
+  { name: 'Compare utilities', path: '/products/overwatch-2-cheats/utilities/' },
 ];
 
-const utilityUseCases: Record<string, string> = {
-  'hwid-spoofer': 'New PC or hardware flag after a ban—reset how your machine appears before a new account.',
-  ugc: 'Structured appeal and account recovery workflows when access is restricted.',
-  'unlock-all': 'Local cosmetic preview and loadouts without buying every arcana on Steam.',
-};
+
 ---
 
 <BaseLayout
@@ -37,9 +33,9 @@ const utilityUseCases: Record<string, string> = {
   description={seo.description}
   jsonLd={[
     webPageSchema({
-      name: 'Compare Dota 2 utilities',
+      name: 'Compare Overwatch 2 utilities',
       description: seo.description,
-      url: '/products/dota-2-cheats/utilities/',
+      url: '/products/overwatch-2-cheats/utilities/',
     }),
     breadcrumbSchema(breadcrumbs),
     itemListSchema(
@@ -74,7 +70,7 @@ const utilityUseCases: Record<string, string> = {
             {utilities.map((product) => (
               <TableRow>
                 <TableCell class="font-medium">{product.title}</TableCell>
-                <TableCell class="text-muted-foreground">{utilityUseCases[product.slug] ?? product.desc}</TableCell>
+                <TableCell class="text-muted-foreground">{product.subtitle}</TableCell>
                 <TableCell>
                   <a href={productPath(product.slug)} class="text-primary hover:underline">
                     View {product.category ?? 'details'}

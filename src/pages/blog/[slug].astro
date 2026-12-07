@@ -50,10 +50,10 @@ function linkify(text: string): string {
       const normalized = normalizeInternalPath(href);
       return `<a href="${normalized}">${label}</a>`;
     })
-    .replace(/(https:\/\/dotacheats\.com[^\s.,;)]*)/g, (_match, url: string) => {
-      const path = url.replace(/^https:\/\/dotacheats\.com/, '');
+    .replace(/(https:\/\/ow2cheats\.com[^\s.,;)]*)/g, (_match, url: string) => {
+      const path = url.replace(/^https:\/\/ow2cheats\.com/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://dotacheats.com${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://overwatch2hacks.com${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -99,7 +99,7 @@ const published = parseBlogDate(post.date);
           <figure class="blog-article__hero">
             <ResponsiveImage
               src={post.image}
-              alt={post.title}
+              alt={post.imageAlt ?? post.title}
               width={960}
               height={540}
               loading="eager"
@@ -180,7 +180,7 @@ const published = parseBlogDate(post.date);
 
           <nav class="blog-article__actions" aria-label="Continue reading">
             <Button as="a" href={GENERAL_CTA_URL} variant="primary" aria-label={t.ui.checkoutAria}>
-              Buy Dota 2 Cheats
+              Buy Overwatch 2 Cheats
               <Icon name="arrowRight" size={17} />
             </Button>
             <Button as="a" href={ROUTES.products} variant="outline">

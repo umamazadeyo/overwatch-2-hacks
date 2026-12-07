@@ -1,71 +1,66 @@
-/**
- * Central titles/descriptions for high-traffic routes.
- * After Search Console shows impressions, edit the matching path here and redeploy.
- */
-
 export interface PageSeoEntry {
   title: string;
   description: string;
 }
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
-  '/': {
-    // gscNote: Keep primary keyword "dota 2 cheats" near front; trim if title truncates in SERP.
-    title: 'Dota 2 Cheats & Hacks | Scripts, Map Hack & ESP',
-    description:
-      'Dota 2 cheats for PC ranked: scripts, map hack, zoom hack, and skin changer tiers updated every patch at dotacheats.com.',
+  "/": {
+    "title": "Overwatch 2 Hacks for PC | Aimbot & ESP",
+    "description": "Compare Overwatch 2 cheat software for PC. Explore the aimbot and player ESP screenshots, then open the product details for a closer look."
   },
-  '/products/dota-2-cheats/': {
-    title: 'Dota 2 Elite Cheats & Utility Products',
-    description:
-      'Elite dota 2 cheats plus HWID spoofer, UGC tools, and Skin Changer utilities for Steam ranked on dotacheats.com.',
+  "/products/overwatch-2-cheats/": {
+    "title": "Overwatch 2 Cheats Catalog | PC Software & Utilities",
+    "description": "Browse the software catalog and select a product to see its features and screenshots."
   },
-  '/products/dota-2-cheats/elite/': {
-    title: 'Dota 2 Elite Cheats | Bots & Full Map Hack',
-    description:
-      'Elite tier: auto farm bot, kill steal, skin changer, full map hack suite, and priority patch delivery.',
+  "/products/overwatch-2-cheats/utilities/": {
+    "title": "PC Utility Comparison | HWID, UGC & Cosmetics",
+    "description": "Compare the three standalone utilities by purpose and open the corresponding product details."
   },
-  '/products/dota-2-cheats/utilities/': {
-    title: 'Dota 2 Utilities | HWID, UGC & Skin Changer',
-    description:
-      'Choose HWID Spoofer, UGC, or Skin Changer—when each utility fits and links to full product pages.',
+  "/faq/": {
+    "title": "Overwatch 2 Software FAQ | Products & Access",
+    "description": "Product and checkout questions."
   },
-  '/blog/': {
-    title: 'Dota 2 Cheats Guides & Patch Notes',
-    description:
-      'Setup guides, Lite vs Pro comparisons, VAC patch checklists, and ranked config tips for dota cheats.',
+  "/forum/": {
+    "title": "Overwatch 2 Community | Product Discussions",
+    "description": "Browse community questions about PC software, product screenshots and the catalog."
   },
-  '/forum/': {
-    title: 'Dota 2 Community Forum | DotaCheats',
-    description: 'Join Dota players to discuss heroes, builds, patch changes, guides, and community moments.',
+  "/blog/": {
+    "title": "Overwatch 2 Product Guides | Aim & Visual Previews",
+    "description": "Review PC software screenshots and compare catalog options."
   },
-  '/faq/': {
-    title: 'FAQ | Dota 2 Cheats, Products & Setup',
-    description:
-      'Answers on cheat tiers, map hack, scripts, HWID tools, checkout, and blog guides at dotacheats.com.',
+  "/support/": {
+    "title": "Contact Overwatch 2 Product Support",
+    "description": "Find checkout help, Discord support and answers to common product questions."
   },
-  '/terms/': {
-    title: 'Terms & Conditions | DotaCheats',
-    description:
-      'Purchase terms, license use, and refund policy for DotaCheats products sold through dotacheats.com.',
+  "/about/": {
+    "title": "About Overwatch 2 Hacks",
+    "description": "Overwatch 2 software, gameplay galleries and product guides for PC."
   },
-  '/privacy/': {
-    title: 'Privacy Policy | DotaCheats',
-    description:
-      'How dotacheats.com uses analytics, cookies, and contact data when you browse or request support.',
+  "/terms/": {
+    "title": "Terms & Conditions",
+    "description": "Terms for using the catalog and accessing third-party product listings."
   },
-  '/about/': {
-    title: 'About DotaCheats',
-    description:
-      'What DotaCheats publishes: Dota 2 cheat tiers, utilities, guides, and status notes at dotacheats.com.',
+  "/privacy/": {
+    "title": "Privacy Policy",
+    "description": "How this website uses contact information, analytics and cookies."
   },
-  '/support/': {
-    title: 'Support | DotaCheats',
-    description:
-      'Get help with loader setup, HWID, and checkout for Dota 2 cheat tiers and utilities.',
+  "/products/overwatch-2-cheats/elite/": {
+    "title": "Overwatch 2 PC Software | Product Details",
+    "description": "Compare the Overwatch 2 aimbot, ESP and miscellaneous menu screenshots in one gallery."
   },
+  "/products/overwatch-2-cheats/hwid-spoofer/": {
+    "title": "HWID Spoofer | Product Details",
+    "description": "Review the standalone hardware ID utility and its dedicated checkout."
+  },
+  "/products/overwatch-2-cheats/ugc/": {
+    "title": "UGC | Product Details",
+    "description": "Browse the UGC account support listing and its access option."
+  },
+  "/products/overwatch-2-cheats/unlock-all/": {
+    "title": "Skin Changer | Product Details",
+    "description": "Explore the separate cosmetic utility and open its product listing."
+  }
 };
-
 export function normalizeSeoPath(pathname: string): string {
   let path = pathname || '/';
   if (!path.startsWith('/')) path = `/${path}`;

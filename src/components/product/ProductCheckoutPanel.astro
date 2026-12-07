@@ -2,7 +2,6 @@
 import type { ProductPage } from '../../data/products';
 import {
   checkoutUrlWithPlan,
-  formatPlanPrice,
   getProductPlans,
 } from '../../data/productPricing';
 import Icon from '../icons/Icon.astro';
@@ -52,21 +51,15 @@ const isSinglePlan = plans.length === 1;
                 <RadioGroupItem value={plan.id} variant="primary" />
                 <span class="text-sm font-medium">{plan.label}</span>
               </span>
-              <span class="shrink-0 text-sm font-semibold tabular-nums text-foreground">
-                {formatPlanPrice(plan.priceUsd)}
-              </span>
             </label>
           ))
         }
       </RadioGroup>
 
       <div class="flex items-end justify-between gap-3 border-t border-border pt-4">
-        <span class="text-xs font-medium uppercase tracking-wider text-muted-foreground">Total</span>
+        <span class="text-xs font-medium uppercase tracking-wider text-muted-foreground">Selected access</span>
         <p class="text-right font-[family-name:var(--font-heading)] text-2xl font-bold leading-none text-primary">
-          <span data-checkout-total>{formatPlanPrice(defaultPlan.priceUsd)}</span>
-          <span class="block text-sm font-medium text-muted-foreground" data-checkout-note>
-            {defaultPlan.priceNote}
-          </span>
+          <span data-checkout-total>{defaultPlan.label}</span>
         </p>
       </div>
 
@@ -95,7 +88,7 @@ const isSinglePlan = plans.length === 1;
       const plansRaw = root.getAttribute('data-plans');
       if (!buyUrl || !plansRaw) return;
 
-      type Plan = { id: string; priceUsd: number; priceNote: string };
+      type Plan = { id: string; label: string };
       let plans: Plan[] = [];
       try {
         plans = JSON.parse(plansRaw) as Plan[];
@@ -105,17 +98,15 @@ const isSinglePlan = plans.length === 1;
 
       const group = root.querySelector('[data-sw-radio-group]');
       const totalEl = root.querySelector('[data-checkout-total]');
-      const noteEl = root.querySelector('[data-checkout-note]');
       const buyBtn = root.querySelector<HTMLAnchorElement>('[data-checkout-buy]');
-      if (!group || !totalEl || !noteEl || !buyBtn) return;
+      if (!group || !totalEl || !buyBtn) return;
 
       const sync = () => {
         const planId = group.getAttribute('data-value') ?? plans[0]?.id;
         const plan = plans.find((p) => p.id === planId) ?? plans[0];
         if (!plan) return;
 
-        totalEl.textContent = `$${plan.priceUsd}`;
-        noteEl.textContent = plan.priceNote;
+        totalEl.textContent = plan.label;
         const separator = buyUrl.includes('?') ? '&' : '?';
         buyBtn.href = `${buyUrl}${separator}plan=${plan.id}`;
       };
