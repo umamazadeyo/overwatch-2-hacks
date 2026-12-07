@@ -9,7 +9,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { SITE_URL } from '../src/config/site.ts';
+import { SITE_URL } from './site-origin.mjs';
 
 const args = process.argv.slice(2);
 function argValue(flag) {

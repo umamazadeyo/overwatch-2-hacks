@@ -4,8 +4,7 @@
  */
 import { spawnSync } from 'node:child_process';
 import process from 'node:process';
-
-const PRODUCTION_ORIGIN = 'https://overwatch2hacks.com';
+import { PRODUCTION_ORIGIN } from './site-origin.mjs';
 
 const requested = process.env.PUBLIC_SITE_ORIGIN?.replace(/\/$/, '');
 if (requested?.includes('workers.dev')) {
